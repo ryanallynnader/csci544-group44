@@ -41,6 +41,7 @@ Option B: one shared conda environment for the whole group (made once, by one pe
   module load conda
   mamba create -y --prefix /project2/xiangren_1987/44_group/envs/group44 python=3.11
   conda activate /project2/xiangren_1987/44_group/envs/group44
+  conda env config vars set PYTHONNOUSERSITE=1    (ignore ~/.local packages; then deactivate and activate again)
   pip install vllm==0.31.0 torch==2.13.0 transformers==5.17.0 duckdb==1.5.6 pyarrow==26.0.0 zstandard==0.25.0 \
               orjson==3.13.0 huggingface_hub==1.33.0 matplotlib==3.11.2 anthropic==1.14.0 openai==3.31.0
   pip cache purge
@@ -53,6 +54,8 @@ Option B: one shared conda environment for the whole group (made once, by one pe
     sbatch --export=ALL,CONDA_ENV=/project2/xiangren_1987/44_group/envs/group44 sample.sbatch
     sbatch --export=ALL,CONDA_ENV=/project2/xiangren_1987/44_group/envs/group44,MODEL=qwen,STUDY=a --gres=gpu:1 label.sbatch
   - Always "module purge" first; the cluster's Python and conda's Python clash otherwise.
+  - If you also used Option A, PYTHONNOUSERSITE=1 (set above) stops those ~/.local packages
+    from mixing in. Without it, importing vllm crashes.
   - Don't run "conda init" (it edits ~/.bashrc).
   - Without CONDA_ENV, the job scripts use Option A.
 

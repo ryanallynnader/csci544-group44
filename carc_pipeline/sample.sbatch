@@ -23,6 +23,7 @@ if [ -n "${CONDA_ENV:-}" ]; then   # conda environment (see notes.txt), else the
     module load conda
     eval "$(conda shell.bash hook)"
     conda activate "$CONDA_ENV"
+    export PYTHONNOUSERSITE=1   # ignore packages in ~/.local, which would clash with the environment
 else
     module load gcc/13.3.0 python/3.11.9
 fi

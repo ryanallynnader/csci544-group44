@@ -1,2 +1,4 @@
 study_B_depth_sweep.csv filter=lfs diff=lfs merge=lfs -text
 study_A_4condition.csv filter=lfs diff=lfs merge=lfs -text
+data/study_A_4condition.csv filter=lfs diff=lfs merge=lfs -text
+data/study_B_depth_sweep.csv filter=lfs diff=lfs merge=lfs -text

@@ -1,8 +1,13 @@
 import csv
 import sys
 from collections import Counter, defaultdict
+from pathlib import Path
 
-CSV_PATH = sys.argv[1] if len(sys.argv) > 1 else "study_A_4condition.csv"
+CSV_PATH = (
+    Path(sys.argv[1])
+    if len(sys.argv) > 1
+    else Path(__file__).resolve().parent.parent / "data" / "study_A_4condition.csv"
+)
 
 PANEL = ["qwen2.5-7b", "llama-3.1-8b", "mistral-small-3.2-24b", "gemma-3-27b", "llama-3.3-70b-fp8", "qwen2.5-72b-awq", "claude-haiku-5.5", "gpt-6-luna"]
 LABELS = ["stance", "toxicity", "emotion", "sarcasm"]

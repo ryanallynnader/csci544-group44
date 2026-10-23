@@ -1,10 +1,14 @@
 import csv
 import sys
 from collections import defaultdict
+from pathlib import Path
 
-CSV_PATH = sys.argv[1] if len(sys.argv) > 1 else "study_B_depth_sweep.csv"
+CSV_PATH = (
+    Path(sys.argv[1])
+    if len(sys.argv) > 1
+    else Path(__file__).resolve().parent.parent / "data" / "study_B_depth_sweep.csv"
+)
 
-# The 5 open models that finished every label (llama-3.3-70b-awq only finished emotion).
 MODELS = ["qwen2.5-7b", "llama-3.1-8b", "mistral-small-3.2-24b", "gemma-3-27b", "qwen2.5-72b-awq"]
 LABELS = ["sarcasm", "toxicity", "stance", "emotion"]
 DEPTHS = range(11)

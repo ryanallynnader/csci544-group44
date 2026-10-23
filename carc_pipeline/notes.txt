@@ -1,0 +1,217 @@
+CARC PIPELINE: from the Reddit dump to the two CSVs in data/
+=============================================================
+
+WHERE EVERYTHING LIVES
+----------------------
+/project2/xiangren_1987/44_group/          shared group folder
+  csci544-group44/                        this repo (git pull here)
+    carc_pipeline/                        <- cd here before running anything below; job logs (*.out) land here
+    analysis/                             figure1.py, figure2.py, figure3.py
+    label_site/                           the human labeling website (see its README.md)
+    data/                                 the two final CSVs from midterm presentation (step 6 writes them)
+    figures/
+  data/                                   shared, NOT in git (~900 MB)
+    data_test_1/                          study A sample (step 4)
+    data_depth10/                         study B sample (step 4)
+    data_human_1/sheets/                  blank human labeling sheets (step 4)
+    data_human_1/responses/<rater>.csv    human answers (read_responses.py writes them)
+    labels/study_a/<model>.jsonl          model answers for study A (step 5)
+    labels/study_b/<model>.jsonl          model answers for study B (step 5)
+
+/scratch2/$USER/                          your own scratch folder ($SCRATCH_DIR), big files
+  reddit_download_test/reddit/            raw Reddit dump, 3.1 TB (step 1)
+  reddit_processed/2024_12/               Parquet tables for one month (step 3)
+  qwen25_7b_instruct/, gemma3_27b_it/ ... model weights (step 2)
+
+To use a different scratch folder: export SCRATCH_DIR=/scratch1/$USER before running anything,
+and add SCRATCH_DIR=... to --export=ALL,... when you sbatch.
+
+ONE-TIME SETUP (pick one)
+--------------
+Option A: the cluster's Python (what we used; these are the exact versions)
+  module load gcc/13.3.0 python/3.11.9
+  pip install --user vllm==0.31.0 torch==2.13.0 transformers==5.17.0 duckdb==1.5.6 pyarrow==26.0.0 \
+                     zstandard==0.25.0 orjson==3.13.0 huggingface_hub==1.33.0 matplotlib==3.11.2
+  pip install --user anthropic==1.14.0 openai==3.31.0     (only for the API models)
+  pip cache purge
+
+Option B: one shared conda environment for the whole group (made once, by one person)
+  ssh <you>@hpc-transfer1.usc.edu              (installing downloads packages: do it on the transfer node)
+  module purge
+  module load conda
+  mamba create -y --prefix /project2/xiangren_1987/44_group/envs/group44 python=3.11
+  conda activate /project2/xiangren_1987/44_group/envs/group44
+  pip install vllm==0.31.0 torch==2.13.0 transformers==5.17.0 duckdb==1.5.6 pyarrow==26.0.0 zstandard==0.25.0 \
+              orjson==3.13.0 huggingface_hub==1.33.0 matplotlib==3.11.2 anthropic==1.14.0 openai==3.31.0
+  pip cache purge
+
+  Then everyone uses it like this:
+    module purge
+    module load conda
+    conda activate /project2/xiangren_1987/44_group/envs/group44
+  and passes it to every job script:
+    sbatch --export=ALL,CONDA_ENV=/project2/xiangren_1987/44_group/envs/group44 sample.sbatch
+    sbatch --export=ALL,CONDA_ENV=/project2/xiangren_1987/44_group/envs/group44,MODEL=qwen,STUDY=a --gres=gpu:1 label.sbatch
+  - Always "module purge" first; the cluster's Python and conda's Python clash otherwise.
+  - Don't run "conda init" (it edits ~/.bashrc).
+  - Without CONDA_ENV, the job scripts use Option A.
+
+
+
+
+
+Step 1: download the Reddit torrent (3.1 TB, a day or more)
+  ssh <you>@hpc-transfer1.usc.edu
+  cd /project2/xiangren_1987/44_group/csci544-group44/carc_pipeline
+  tmux new -s reddit
+  bash download_reddit.sh
+  - No options. Writes to $SCRATCH_DIR/reddit_download_test/reddit/.
+  - Check you have 3.2 TB free first (myquota).
+  - If it stops, run it again and it continues.
+
+* download_reddit.sh: downloads the whole Reddit torrent (not tested)
+
+
+
+
+
+
+
+
+Step 2: download the open models (~300 GB, Hugging Face)
+  ssh <you>@hpc-transfer1.usc.edu
+  cd /project2/xiangren_1987/44_group/csci544-group44/carc_pipeline
+  tmux new -s models
+  hf auth login
+  bash download_models.sh
+  - Before the first run, accept the licenses for Llama 3.1 8B and Gemma 3 27B on their Hugging Face pages.
+  - To download only some models, put # in front of the lines you don't want.
+  - Writes one folder per model to $SCRATCH_DIR.
+
+* download_models.sh: downloads the 7 open models (not tested)
+
+
+
+
+
+
+
+
+Step 3: convert to Parquet (~100 min per month)
+  sbatch convert_to_parquet.sbatch                              # December 2024 (what we used)
+  sbatch --export=ALL,MONTH=2023-06 convert_to_parquet.sbatch   # any other month
+  - Reads $SCRATCH_DIR/reddit_download_test/reddit/, writes $SCRATCH_DIR/reddit_processed/<YYYY_MM>/.
+  Options if you run the Python file directly (python convert_to_parquet.py ...):
+  - --month YYYY-MM   which month (default 2024-12)
+  - --root            where the downloaded dump is
+  - --out             where to write the Parquet tables
+  - --limit N         only the first N lines of each file, for a quick test
+
+* convert_to_parquet.py/sbatch: Reddit dump -> Parquet (tested on the first 2M rows: identical)
+
+
+
+
+
+
+
+
+Step 4: build the samples (~45 min for everything)
+  sbatch sample.sbatch                                   # study A + study B + human sheets -> 44_group/data/
+  sbatch --export=ALL,OUT_ROOT=/some/folder sample.sbatch  # write somewhere else instead
+  - Refuses to replace a sample that already exists, so the originals are safe.
+  Options if you run the Python file directly (python sample.py ...):
+  - --study a|b|human|all   which sample. b and human need study A to exist first.
+  - --month-dir             which converted month to sample from
+  - --a-out, --b-out, --human-out   output folders (default 44_group/data/...)
+  - --n                     comments per study (default 1000)
+  - --overwrite             allow replacing an existing sample
+
+* sample.py/sbatch: builds study A, study B and the human sheets (tested: identical to ours)
+
+
+
+
+
+
+
+
+
+
+
+
+
+Step 5: label with a model
+  Open models (GPU job):
+    sbatch --job-name=gemma --export=ALL,MODEL=gemma27,STUDY=a label.sbatch
+    sbatch --job-name=qwen  --export=ALL,MODEL=qwen,STUDY=b --gres=gpu:1 label.sbatch
+  - MODEL: qwen, llama, mistral24, gemma27, qwen72-awq, llama70-awq, llama70-fp8
+  - STUDY: a (16,000 prompts) or b (44,000 prompts)
+  - qwen and llama need 1 GPU (add --gres=gpu:1); the others need 2 (the default).
+  - Writes 44_group/data/labels/study_<a|b>/<MODEL>.jsonl
+
+  API models (no GPU, any computer with the data folder):
+    export ANTHROPIC_API_KEY=...
+    python label.py --model claude-haiku --renderings ../../data/data_test_1/renderings.jsonl \
+                    --out ../../data/labels/study_a/claude-haiku.jsonl
+  - Also: gpt-6-luna (OPENAI_API_KEY) and gpt-oss (CEREBRAS_API_KEY).
+  - For study B use data_depth10 and labels/study_b.
+
+  Options (python label.py ...):
+  - --model           which model (list above)
+  - --renderings      the prompt file to label
+  - --out             where to save the answers
+  - --items N         only the first N comments, for a quick test
+  - --max-model-len   open models only; 8192 for study B (the job script sets it)
+  - --workers         API requests at the same time (default 16)
+  - --requests-per-minute   gpt-oss speed limit (default 100)
+
+  If a run stops, run the same command again and it continues where it stopped.
+
+* label.py/sbatch: labels the prompts with a model (tested: qwen on 80 prompts, 79 matched; API models not run)
+
+
+
+
+
+
+
+
+
+Human labels (any time after step 4)
+  python build_label_site.py
+  - Fills label_site/data/ with each rater's 200 screens from data_human_1/sheets/.
+  - Put label_site/ online and send each person their link (setup in label_site/README.md).
+  When people are done, download the Google Sheet's responses tab as CSV, copy it here, and run:
+  python read_responses.py "Group 44 labels - responses.csv"
+  - Writes data_human_1/responses/<rater>.csv, one file per rater.
+  - Keeps the earliest answer if a screen was sent twice; sets stance to not_applicable on
+    no-context screens (the click is kept in stance_original).
+  - --raters member1 member3   only these raters
+
+* build_label_site.py: makes the website's data files (tested: same as the site we used)
+* read_responses.py: Google Sheet download -> answer files (tested: rebuilds member1.csv exactly)
+
+
+
+
+
+
+
+Step 6: make the CSVs (1 minute)
+  python make_csv.py
+  - Reads 44_group/data/ (samples, labels/study_a, labels/study_b, data_human_1/responses).
+  - Writes the repo's data/study_A_4condition.csv and data/study_B_depth_sweep.csv.
+  - A model column appears only if that model's label file exists.
+  Options:
+  - --data-root           the shared data folder (default 44_group/data)
+  - --labels-a, --labels-b  label folders (default <data-root>/labels/study_a and study_b)
+  - --out                 where to write the CSVs (default the repo's data/)
+
+* make_csv.py: builds the two CSVs so members can use the data on their own computers (tested)
+
+
+Then, on any computer:
+  python analysis/figure1.py      trust table (panel vs human, each LLM vs panel)
+  python analysis/figure2.py      labels changed and agreement by condition
+  python analysis/figure3.py      depth curve, saves figures/figure3.png (needs matplotlib)

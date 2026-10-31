@@ -1,5 +1,11 @@
 # Group 44
 
+## Label Website Link
+
+https://ryanallynnader.github.io/544-project-poll1/
+
+https://docs.google.com/spreadsheets/d/1Sx1chJoSIOfc-L2Qbo3F9xcYXQ2Xh6xJkza48kyohAk/edit?gid=828311105#gid=828311105
+
 ## Datasets
 
 ![Dataset experiments](figures/dataset_experiments.png)

@@ -1,0 +1,1941 @@
+python set1_print.py
+==============================================================================
+Set 1: 50 comments (the random draw people are labeling now), from Study A.
+For each label type: nine-model majority before -> after
+(stance: from PARENT to 4 REAL; the others: from NO CONTEXT to 4 REAL).
+* marks a label type whose majority changes; TIE means two answers tied.
+==============================================================================
+
+  ---------- comment 1 of 50 ----------
+  [1] t1_lzx00dq  r/Advice
+      comment_id:  t1_lzx00dq
+      comment:     "Absolutely not. They make you empty your pockets. They stand outside the stall to listen. You are timed. It..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 7, toxic 2  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 8, sarcastic 1  |  not_sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 8, agree 1
+      emotion:   anger  ->  TIE
+                 no context -> 4 real:  anger 4, disgust 2, fear 2, neutral 1  |  fear 4, neutral 4, anger 1
+      link:        https://www.reddit.com/r/Advice/comments/1h49pby/nursing_school_drug_test_help_oxycodone_and/lzx00dq/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/JFC_ucantbeserious:
+              Google says they can show up in urine tests for up to 3-4 days, but it can be
+              longer if you have a lot built up in your system.
+              Sounds like it’s probably you’ll be negative, but also possible you won’t be.
+          [2] u/Able_North_7438:
+              so what do you think i should do?? i’m literally laying in bed crying. i’m
+              terrified
+          [3] u/JFC_ucantbeserious:
+              Try to calm down: this is a possible consequence of taking drugs you weren’t
+              prescribed. Surely you understood that, no?
+              I don’t judge you for it (I partake myself on occasion), but you’re not a victim
+              here. You made a decision and this is the consequence.
+              You have more than four days before the test so it will most likely be clean. If
+              it’s not, then you either try to start over with nursing school or figure out a
+              different career path.
+              If it is, thank your lucky stars and be smarter about these things in the future.
+              That’s all you can really do. Freaking out isn’t going to change anything about
+              the situation. Better to use your time to game out how you’ll handle it if doesn’t
+              go well.
+          [4] u/Able_North_7438:
+              do you think that i should be trying to get some other urine?
+          [FINAL] u/Creighton2023:
+              Absolutely not. They make you empty your pockets. They stand outside the stall to
+              listen. You are timed. It has to match the right temperature. You can’t even wash
+              your hands before you hand it to them. Trying to fraudulently do a drug test will
+              expel you from school forever.
+
+  ---------- comment 2 of 50 ----------
+  [2] t1_lzy2pea  r/AITAH
+      comment_id:  t1_lzy2pea
+      comment:     ""Best" disclosure, I'd say typically in private with lots of pre-disclosure buttering up and lots of reassu..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 8, toxic 1  |  not_toxic 8, toxic 1
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 5, sarcastic 4  |  not_sarcastic 5, sarcastic 4
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 4, neutral 3, disagree 2  |  agree 5, neutral 3, disagree 1
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 7, disgust 1, anger 1  |  neutral 9
+      link:        https://www.reddit.com/r/AITAH/comments/1h4doz5/wife_casually_said_ive_already_looked_into_how_to/lzy2pea/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Consistent-Tip-7819:
+              I would be equally as shocked if my partner of 25-years said this to me, but then
+              I'd have to remember that this is exactly the advice I give in my finance job,
+              which is to keep inheritance segregated, even in the best relationships.
+          [2] u/begging4n00dz:
+              Keeping inheritances separate is just as good of advice as not throwing that
+              you're going to keep your inheritances separate in your spouse's face in a casual
+              conversation lol
+          [3] u/Enough-Process9773:
+              THIS.
+              OP is NTA for being upset.
+              Wife is not TA for making these plans, she's only TA for *announcing casually*
+              that she's making these plans.
+          [4] u/ohemgee0309:
+              Not trying to be rude genuinely curious…what would be the best way *to* go about
+              letting your spouse know you plan to keep an inheritance separate?
+              No one is the AH here IMO
+          [FINAL] u/SvPaladin:
+              "Best" disclosure, I'd say typically in private with lots of pre-disclosure
+              buttering up and lots of reassurances during / after.
+              But outside of the whole "I don't care if it hurts, it is what it is", NAH.
+
+  ---------- comment 3 of 50 ----------
+  [3] t1_m02912e  r/Askpolitics     changes: *emotion
+      comment_id:  t1_m02912e
+      comment:     "You mean Democrats only got 2/5ths by cheating?"
+      toxicity:  toxic  ->  toxic
+                 no context -> 4 real:  toxic 6, not_toxic 3  |  toxic 5, not_toxic 4
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+    * emotion:   anger  ->  neutral
+                 no context -> 4 real:  anger 6, neutral 1, surprise 1, disgust 1  |  neutral 3, disgust 2, surprise 2, anger 1
+      link:        https://www.reddit.com/r/Askpolitics/comments/1h4wmw1/with_inflation_trending_positive_for_5_months/m02912e/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/CheeseOnMyFingies:
+              Trump and his dishonest supporters are gonna take credit no matter what. They're
+              lying sacks of trash.
+              But tariffs are one of the few issues that Trump has been remarkably consistent
+              about throughout his whole life, beyond his political involvement.
+              It'd be wise not to view Trump as bluffing on tariffs. He wants them, and quite
+              frankly I think those of us who didn't vote for him are hoping the country gets
+              burned by them.
+          [2] u/NewLaw5192:
+              hoping your home country gets burned tells me everything I need to know about you.
+              Democrats would be wise to root out your faction of the party, I call it the TDS
+              and SJW factions, they are not popular with indy's (as seen by Trump historic
+              landslide election victory)
+          [3] u/Mind_if_I_do_uh_J:
+              Three fifths of the electoral votes is a solid win, but not a landslide.
+          [4] u/Adderall_Rant:
+              Only by cheating. Stories of election fraud are being scrubbed. Try to find them.
+          [FINAL] u/Mind_if_I_do_uh_J:
+              You mean Democrats only got 2/5ths by cheating?
+
+  ---------- comment 4 of 50 ----------
+  [4] t1_m060vlh  r/NoStupidQuestions     changes: *sarcasm
+      comment_id:  t1_m060vlh
+      comment:     "Encourage your friend to find a hobby"
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 8, toxic 1
+    * sarcasm:   not_sarcastic  ->  sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  sarcastic 5, not_sarcastic 4
+      stance:    neutral  ->  neutral
+                 parent -> 4 real:  neutral 5, disagree 4  |  neutral 5, disagree 2, agree 2
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 8, disgust 1
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1h5hlfo/could_my_friend_see_charges/m060vlh/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Maleficent_Slide_322:
+              I'm ignorant and could be wrong but no, absolutely not
+          [2] u/Thrillwaukee:
+              What makes you say that?
+          [3] u/Maleficent_Slide_322:
+              Happens all the time. People expose these girls to their parents all the time,
+              without consequence.. unless your friend becomes a real life stalker, nothing will
+              happen
+          [4] u/Thrillwaukee:
+              Thank you, he was just goofing around. No intentions to stalk or harass. She
+              replied saying if it continues she will seek law enforcement.
+          [FINAL] u/Maleficent_Slide_322:
+              Encourage your friend to find a hobby
+
+  ---------- comment 5 of 50 ----------
+  [5] t1_m06l03z  r/AmIOverreacting
+      comment_id:  t1_m06l03z
+      comment:     "Of course. I hate when I give advice about something I have no clue about, and it's no help. So I'm glad yo..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 6, neutral 3  |  agree 6, neutral 3
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 7, joy 2  |  neutral 7, joy 2
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1h5jsuu/aio_for_not_letting_my_mom_meet_my_3_month_old_son/m06l03z/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Awkward-Ad8430:
+              Okay, yeah.
+              I see the issue that you just don't want to see her right now, and she wants to
+              see your son. Would she be able to see him when your husband is with him?
+          [2] u/Desperate-Play-3811:
+              She could, and I have considered that avenue. But then I wonder if that wouldn't
+              just cause more problems later down the road.
+          [3] u/Awkward-Ad8430:
+              Well, it looks like you just have to make the deicide of whether you want to let
+              her in or not. There's nothing wrong with having boundaries, either.
+              For example: For the time being, you can see him but only when I'm not there. Or
+              only when I am there. Or until I say you have to go.
+              Or if you want to let her see him but just not yet: You can see him, but I'm not
+              ready for that to happen yet.
+              I would assume that she's almost completely "healed" because her issue was
+              addiction. All she has to do is break the addiction. But your issue isn't that
+              simple. You're hurt. You're traumatized, and that's going to take longer to heal.
+              She probably is aware that this is her fault, and she just wishes it wasn't. But
+              if the healing takes longer and you don't want her to see him yet, then it's
+              ultimately her fault, and she can only blame herself.
+          [4] u/Desperate-Play-3811:
+              I have said I want her to see him, but I'm not ready yet, but ultimately I do
+              think my trauma is what is holding me back and it is taking time to heal. There's
+              a lot of personal stuff I went through as well that didn't go into this post that
+              I'm still healing from as well. I really appreciate the advice, the outside
+              perspective helps a lot.
+          [FINAL] u/Awkward-Ad8430:
+              Of course. I hate when I give advice about something I have no clue about, and
+              it's no help. So I'm glad you find some value in it. I'm sure you've thought of
+              this. Maybe you've tried this, but a good therapist would absolutely help you
+              understand your trauma and how to heal from it. My cousin went to therapy for how
+              mom and foster-mother treated her/disciplined her, and it really helped her get
+              past that and move forward.
+
+  ---------- comment 6 of 50 ----------
+  [6] t1_m0811om  r/Advice
+      comment_id:  t1_m0811om
+      comment:     "You're only saying this is personal for me because I said "from experience" and because you don't like my a..."
+      toxicity:  toxic  ->  toxic
+                 no context -> 4 real:  toxic 6, not_toxic 3  |  toxic 8, not_toxic 1
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 9  |  anger 9
+      link:        https://www.reddit.com/r/Advice/comments/1h5r797/18_year_old_daughter_unsure_if_she_should_keep/m0811om/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Haunting_Selection16:
+              You don't handle anything, let her figure it out, she is 18.
+          [2] u/Left_Mud_68:
+              She came to me for advice. I’m not going to just say figure it out, you’re 18. I’m
+              getting a plethora of outside opinions to help give the best advice.
+          [3] u/Haunting_Selection16:
+              You literally should say "figure it out, you're 18."  Not ask strangers on the
+              internet about it.  She will never grow up and learn how to make her own decisions
+              with a helicopter Mom, speaking from experience.
+          [4] u/Left_Mud_68:
+              My daughter who “never grew up to make her own decisions” is a (senior in
+              Highschool) firefighter, volunteer who is planning to go into the service. I have
+              supported and given her advice about anything she asked because I’m not just going
+              to dump her into life unprepared but the final decision is up to her. For you to
+              assume I’m a helicopter parent because I’m asking for advice over this sounds like
+              some personal stuff you need to work out
+          [FINAL] u/Haunting_Selection16:
+              You're only saying this is personal for me because I said "from experience" and
+              because you don't like my advice.  My mom didn't do this to me, I have adjacent
+              experience I guess.  Sorry you didn't like my advice, seems like you are worked up
+              because I didn't tell you what you wanted to hear.  I personally don't actually
+              care, but yeah an 18 yr old regardless of their ability to fight fire shouldn't
+              have their mommy helping them choose their friends... IMO!  That's what you asked
+              for... opinions from strangers on the internet... this one doesn't pat you on the
+              back and tell you good job, sorry but def not sorry.
+
+  ---------- comment 7 of 50 ----------
+  [7] t1_m09wli7  r/AmItheAsshole
+      comment_id:  t1_m09wli7
+      comment:     "it's probably just the dad pissed off so pay him no mind! you did the right thing. also guessing that the p..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 8, toxic 1
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 6, sarcastic 3  |  not_sarcastic 7, sarcastic 2
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 7, disagree 2  |  agree 6, disagree 3
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 8, joy 1  |  neutral 8, anger 1
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1h5z7n4/aita_for_calling_the_police_when_the_parents_i/m09wli7/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/CurlyMamaNini:
+              YTA.  You're 20.  Grow the f**k up!  You were being paid by the hour, most likely.
+              The kids were asleep.  It's not like you were being put out or had other plans
+              that late at night.  People go to parties and they run late.  Parents finally get
+              a night away from their kids, they aren't going to be tied to their phones the
+              whole night, especially if the kids aren't babies.  Seriously.  I would expect
+              this from a 15 or 16 year old.  Not a 20 year old.  I used to babysit (when I was
+              15 and 16 - 44 now) and I'd be there until 2 or 3am if the parents were having
+              fun.  This was before cell phones.  They probably were having a good time and lost
+              track of time.  Calling the police, MAJOR overreaction!!!
+          [2] u/SunnyBunny2004:
+              I get that people can run late, but they told me they'd be home by 8:30, and then
+              I couldn't reach them for three hours. It wasn’t just about the time. I was
+              genuinely worried something bad might have happened to them. I didn’t call the
+              police just because I was inconvenienced. I called because I didn’t know what else
+              to do after hours of silence.
+              I get that things were different when you babysat, but nowadays, not answering
+              your phone for hours is a red flag, especially when someone is responsible for
+              your kids. If they had just sent a quick text saying they’d be late, this wouldn’t
+              have escalated.
+          [3] u/CurlyMamaNini:
+              No.  It's not a red flag.  To YOUR generation, it might be.  But you were dealing
+              with ADULTS who aren't tied to their phones.  As evidenced by the fact that your
+              own parents didn't answer their phones either.  Why didn't you call the cops to do
+              a wellness check when your mom didn't answer?
+          [4] u/SunnyBunny2004:
+              It is a red flag. I was babysitting HIS kids. What if something happened with HIS
+              kids??
+          [FINAL] u/lastonetothecar:
+              it's probably just the dad pissed off so pay him no mind! you did the right thing.
+              also guessing that the parents are in their 30s. and if they're at a party,
+              they're definitely on their phones. NTA
+
+  ---------- comment 8 of 50 ----------
+  [8] t1_m0a4ivu  r/AmIOverreacting
+      comment_id:  t1_m0a4ivu
+      comment:     "I just wanna know how you came up with necronorris 😂"
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 8, sarcastic 1  |  not_sarcastic 9
+      stance:    neutral  ->  neutral
+                 parent -> 4 real:  neutral 9  |  neutral 9
+      emotion:   joy  ->  joy
+                 no context -> 4 real:  joy 8, surprise 1  |  joy 6, surprise 2, neutral 1
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1h5lj7o/aio_to_my_gf_not_telling_me_about_having_dated/m0a4ivu/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Big__Dawg__:
+              I would’ve stopped reply after the “ Your insecurities are on you” plus the emoji
+              alone would’ve got her blocked instantly
+          [2] u/PinkishLampshade:
+              That line plus the emoji made me so angry I had to put my phone down, haha.
+          [3] u/Transit_Hub:
+              I took an angry sip of my coffee after seeing it lmao! The absolute nerve of it!
+          [4] u/Necronorris:
+              "Angry sip" reminded me of that cat video from a few years ago where he does the
+              aggressive lick. You might know it😂
+          [FINAL] u/Limplymphnode:
+              I just wanna know how you came up with necronorris 😂
+
+  ---------- comment 9 of 50 ----------
+  [9] t1_m0b5who  r/Christianity
+      comment_id:  t1_m0b5who
+      comment:     "I’m not setting an imprint on atheists by stating “if you’re an atheist you believe something comes nothing..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 8, toxic 1
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 5, anger 4
+      link:        https://www.reddit.com/r/Christianity/comments/1h63e8o/write_me_an_essay_tryna_convert_an_atheist_friend/m0b5who/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Imaginary_Beach_2334:
+              One reason I use because atheist’s love to rely on science to support their
+              religion.
+              Simple as,
+              SOMETHING CAN’T COME FROM NOTHING…
+              So if you are an atheist you believe something came from nothing. Scientifically
+              that’s not possible. Then the Big Bang theory, am I going to believe a theory that
+              says that the Earth formed from “almost nothing” thirteen billion years ago. Or
+              believe when someone says there the son of man who then heals the sick, turns
+              water into wine, walks on water, sacrifices himself on the cross, and then
+              resurrects physically for forty days. The apostles, many disciples, and over five
+              hundred people saw Jesus after his death. Many people thought it was
+              hallucinations until he spoke and Thomas was physically touched by Jesus.
+              John 20:28,
+              “Put your finger here, and see my hands; and put out your hand, and place it in my
+              side; do not be faithless but believing”.
+              I’m praying your friend finds faith in Christ.
+          [2] u/DaTrout7:
+              Not trying to dismiss your comment but just to let you know, the big bang theory
+              doesnt suggest something came from nothing. It suggests matter came from energy
+              that was already there. We know matter can come from energy, and we know for as
+              long as there has been time there has been energy. We havent ever seen a time
+              where there was "nothing".
+              Also it is creationists who say something came from nothing, so even assuming your
+              correct that puts atheists on par with creationists.
+          [3] u/Imaginary_Beach_2334:
+              That’s why I put quotes around “almost nothing”. Not my words, but my point is I’m
+              going to put my faith in Jesus because he did the things he promised and performed
+              extraordinary miracles. That’s why I believe him when he promised external life to
+              those who follow in his word.
+          [4] u/DaTrout7:
+              Yes you went to "almost nothing" after setting the premise of "something from
+              nothing". Its either intentionally misleading/misrepresenting or
+              ignorant/uninformed, i was giving the benefit of the doubt and assuming the latter
+              rather than the former.
+              Im not trying to dissuade you from your faith, just correcting your representation
+              of atheists stances.
+          [FINAL] u/Imaginary_Beach_2334:
+              I’m not setting an imprint on atheists by stating “if you’re an atheist you
+              believe something comes nothing”. If you don’t believe in a higher power then you
+              rely on science and your own understanding. Science states that the Big Bang
+              explosion came from “almost nothing”. Something can’t be almost nothing, it either
+              is or it isn’t.
+
+  ---------- comment 10 of 50 ----------
+  [10] t1_m0ccjmq  r/AITAH
+      comment_id:  t1_m0ccjmq
+      comment:     "I would talk to John ask if he can be a little more protective if you guys are there and Paul is around so ..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 5, neutral 4  |  agree 8, neutral 1
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 9
+      link:        https://www.reddit.com/r/AITAH/comments/1h6akpb/aita_for_storming_out_on_my_bf_when_he_said_i/m0ccjmq/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/707808909808707:
+              “When I was dating John” are you no longer dating?
+              Is Paul actually still a friend of your BF?
+              Also, I’m on John’s side. You say that you only had one spot to workout at the
+              gym. But that’s simply not true. You could have delayed your sets or found a new
+              spot until he moved. Repeatedly bending over in front of a “creep” that claims you
+              like him is an easy way to antagonize your BF. Harmless or not on your side, the
+              situation was avoidable. You could also complain to the gym about his behavior. He
+              has a right to feel upset for a FEW hours. But he needs to get over it soon if you
+              guys won’t switch gyms. And if Paul’s there next time maybe have a friend or your
+              BF stand by if you won’t complain.
+          [2] u/Professional_Tea3230:
+              Dating meaning not in an official relationship yet. We were just going on dates.
+              Paul is his friend, they are not close but they play sport together occasionally.
+              I didn’t delay my set because I warm up with the same exercise each day and I like
+              to keep to my routine.
+          [3] u/707808909808707:
+              Well I’d argue he needs to cut ties with Paul. They have each others contact and
+              occasionally see each other outside the gym. But saying that about you is a no-go.
+              And report Paul if he’s creeping you out. And I get you do the same routine, but
+              you have to be able to adjust if the situation calls for it, like avoiding creeps.
+              It does sound like you are bodybuilders so you probably are at an intimate gym.
+          [4] u/Professional_Tea3230:
+              Yes it’s a small gym which was particularly crowded this morning. We live in a
+              “village” in a non western country so the amenities are not quite the same.
+              But yes going forward I will change the time I visit to hopefully avoid him, even
+              if that means going solo.
+          [FINAL] u/707808909808707:
+              I would talk to John ask if he can be a little more protective if you guys are
+              there and Paul is around so you can workout in peace especially if you’re doing
+              certain exercises. Def think he needs to set better boundaries with Paul, but if
+              you’re in a small place it may be hard to do. Best of luck!
+
+  ---------- comment 11 of 50 ----------
+  [11] t1_m0cejmt  r/relationship_advice
+      comment_id:  t1_m0cejmt
+      comment:     "Well then tell your fiance about your “raunchy” dreams with your BD, how they are “getting to you”, and how..."
+      toxicity:  toxic  ->  toxic
+                 no context -> 4 real:  toxic 8, not_toxic 1  |  toxic 9
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 9  |  sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 9  |  anger 9
+      link:        https://www.reddit.com/r/relationship_advice/comments/1h5btzu/i_27f_keep_dreaming_of_my_ex_fiance_27m_does_this/m0cejmt/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/YuansMoon:
+              Exhibit A: Why guys don’t want to date women with Baby Daddy in the picture.
+          [2] u/Broccoli-Southern:
+              Because having a child bonds two people and sometimes that can be confusing?
+              Sounds like weak men that handle any confusion. This shouldn't have relationships
+              anyway
+          [3] u/YuansMoon:
+              Yes, if you’re confused about your relationship with  your ex who you have to see
+              weekly because he is the baby daddy, then you’re not a good partner for another
+              person.
+          [4] u/Broccoli-Southern:
+              Yes because after my 5 yr marriage I have some confusing DREAMS not feelings, and
+              ask for some help to figure it out 1 time. That must mean I can't be a good wife
+              to my husband.....who just got laid last night so good he couldn't go to work
+              today....yeah I'm awful ur right. Lmao
+          [FINAL] u/YuansMoon:
+              Well then tell your fiance about your “raunchy” dreams with your BD, how they are
+              “getting to you”, and how you have feelings when he’s giving you “eyes” and
+              checking you out.
+              Let him be the judge of your adequacy.
+              Or should we add keeping secrets from him to the list of your fine qualities.
+
+  ---------- comment 12 of 50 ----------
+  [12] t1_m0fh0b3  r/Askpolitics
+      comment_id:  t1_m0fh0b3
+      comment:     "No. It’s all just money, trying to disregard wage theft because it’s a different form is irrelevant. Wage t..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 8, toxic 1  |  not_toxic 8, toxic 1
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 8, sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 9  |  anger 9
+      link:        https://www.reddit.com/r/Askpolitics/comments/1h6f6gv/daily_discussion_equity_in_school_failed_not/m0fh0b3/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/KoolKuhliLoach:
+              How are these two topics related to each other? It seems weird to include the two
+              of these in one post.
+          [2] u/xurdhg:
+              Both are result of progressive policies
+          [3] u/CavyLover123:
+              “Here look at these worthless anecdotes.”
+              Meanwhile wage theft massively outpaces shoplifting, does far more damage to the
+              working class, and the right does not care.
+          [4] u/ElasmoGNC:
+              The counter to wage theft is time fraud, not shoplifting.  None of those things
+              are good, but that’s the more accurate comparison.  Obviously both wage theft and
+              time fraud mostly go unreported, so they’re hard to measure, but personally I’ve
+              seen (and maybe done) waaay more time fraud than wage theft.
+          [FINAL] u/CavyLover123:
+              No. It’s all just money, trying to disregard wage theft because it’s a different
+              form is irrelevant.
+              Wage theft last year was in the realm of $50B.
+              And- time fraud, shrinkage, these are just marginal COGS.
+              The impacted parties? Shareholders. For whom the deck is already heavily stacked.
+              Wage theft hits hardest at the lowest levels.
+              Time fraud would be less of an issue if employers just paid a fair wage, or
+              employees unionized and Forced them to pay a fair wage.
+
+  ---------- comment 13 of 50 ----------
+  [13] t1_m0id6q3  r/Advice     changes: *emotion
+      comment_id:  t1_m0id6q3
+      comment:     "That's good, please remain vigilant of a potential bias against more vulnerable kids. More often than not, ..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 8, sarcastic 1
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 9  |  agree 9
+    * emotion:   anger  ->  neutral
+                 no context -> 4 real:  anger 4, fear 3, sadness 1, neutral 1  |  neutral 7, anger 1, fear 1
+      link:        https://www.reddit.com/r/Advice/comments/1h73632/child_sexual_abuse/m0id6q3/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/chap2176:
+              if you feel something is wrong in your gut, act on it. don’t confront the parents
+              or child, because that would be a lot to take in. tell someone above you, worst
+              that happens is that it didn’t happen; best that happens is you save a child from
+              a horrible situation.
+          [2] u/Ilvesarahpaulsonalot:
+              The thing is, I think it’s the father... and i want to have more concrete evidence
+              before i bring this up to my supervisor. Something like this would destroy a
+              family.
+          [3] u/lydocia:
+              Ask yourself, would you go to your supervisor with this if it weren't an autistic
+              kid?
+          [4] u/Ilvesarahpaulsonalot:
+              I am going to report this next time i meet w my supervisor - being autistic
+              doesn’t matter. I would say the same thing if they weren’t. I began having
+              suspicions about this yesterday.
+          [FINAL] u/lydocia:
+              That's good, please remain vigilant of a potential bias against more vulnerable
+              kids.
+              More often than not, people will go "oh yeah but it *could* be because of the
+              autism" because they don't understand autism and then these kids' abuse flies
+              under the radar.
+
+  ---------- comment 14 of 50 ----------
+  [14] t1_m0o96is  r/AskMenAdvice
+      comment_id:  t1_m0o96is
+      comment:     "Can you delineate what you think is the difference between those two possibilities?"
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    neutral  ->  neutral
+                 parent -> 4 real:  neutral 9  |  neutral 8, disagree 1
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 9
+      link:        https://www.reddit.com/r/AskMenAdvice/comments/1h7vddh/bf_likes_corporal_punshment_i_do_not_what_now/m0o96is/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Fessir:
+              I think you should not defer this discussion into the future, because when you
+              already have children it will be with someone you fundamentally disagree about how
+              to raise your child and that seems a little late to feel out each other's
+              sensibilities on that.
+              I'm leaving the dog part out of it, because I have a little more sympathy for
+              being exasperated about a dog chewing electrical wire and potentially killing
+              itself.
+          [2] u/throwaway4223333:
+              I guess I don't know how to proceed, because I worry he will just submit and say
+              "sure babe" and not actually agree with me if we have a good convo about it
+          [3] u/Kahlister:
+              Why would you be with someone who has so little respect for your values or your
+              intellect that he just humors you and lies when you try to have a serious
+              conversation?
+          [4] u/throwaway4223333:
+              He would never say "sure babe", what I'm saying is I don't want him to fake-bend
+              over backwards on this opinion if it's not genuine
+          [FINAL] u/Kahlister:
+              Can you delineate what you think is the difference between those two
+              possibilities?
+
+  ---------- comment 15 of 50 ----------
+  [15] t1_m0pjvs1  r/Askpolitics
+      comment_id:  t1_m0pjvs1
+      comment:     "Well, for the first two, abortion and same-sex marriage, the majority of people support both being legal, s..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    neutral  ->  neutral
+                 parent -> 4 real:  neutral 5, disagree 4  |  neutral 7, disagree 2
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 9
+      link:        https://www.reddit.com/r/Askpolitics/comments/1h7fl1t/is_anyone_out_there_economically_progressive_but/m0pjvs1/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/TrueSmegmaMale:
+              Yes this is literally me. Economically left, socially right. Social issues of
+              Trump, economics of Bernie. Born to shit, forced to wipe
+          [2] u/Spendinit:
+              Did this is exactly me. Bernie tax code, far left healthcare ideas, even to an
+              extent very liberal on immigration. But as soon as the left starts talking about
+              moral issues, they absolutely lose me.
+          [3] u/Ahjumawi:
+              Which issues do you mean when you say "moral issues?"
+          [4] u/Spendinit:
+              So I've learned that these conversations don't go very well on reddit. The average
+              person does not have anything even remotely resembling an open mind about
+              anything. I don't support where extreme Democrats or extreme conservatives stand
+              on issues like abortion, same sex marriage, or transgender things
+          [FINAL] u/Ahjumawi:
+              Well, for the first two, abortion and same-sex marriage, the majority of people
+              support both being legal, so those are the mainstream opinions at this point.
+              What do you mean by extreme positions on either issue for Democrats? I'm not
+              trying to cross-examine you, I'm just genuinely curious.
+
+  ---------- comment 16 of 50 ----------
+  [16] t1_m0uvcb5  r/AmItheAsshole
+      comment_id:  t1_m0uvcb5
+      comment:     "It is a bit, and usually the gender roles would be reversed, but this is something that you guys have to wo..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 5, neutral 4  |  agree 5, neutral 4
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 9
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1h8qv4e/aita_for_husband_not_interested_in_physical/m0uvcb5/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Varlane:
+              INFO have you talked about it with him ?
+          [2] u/Beginning_Singer_226:
+              I had a conversation with him and he mentioned he really feel hot and find it
+              difficult to sleep after having sex at night.
+          [3] u/Varlane:
+              Then the trick might be to have sex earlier ?
+          [4] u/Beginning_Singer_226:
+              Isn’t it concerning that one person have to take the initiative always and we are
+              only one month into our marriage , and this is not the story i hear from other
+              newly weds.
+          [FINAL] u/Varlane:
+              It is a bit, and usually the gender roles would be reversed, but this is something
+              that you guys have to work out by communicating how to make it happen more often.
+
+  ---------- comment 17 of 50 ----------
+  [17] t1_m0y9ea5  r/AITAH     changes: *toxicity
+      comment_id:  t1_m0y9ea5
+      comment:     "Are all Tauruses known to be petulant children or something?"
+    * toxicity:  not_toxic  ->  toxic
+                 no context -> 4 real:  not_toxic 5, toxic 4  |  toxic 7, not_toxic 2
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 8, neutral 1  |  disagree 9
+      emotion:   TIE  ->  anger
+                 no context -> 4 real:  neutral 4, anger 4, disgust 1  |  anger 4, disgust 2, neutral 2, surprise 1
+      link:        https://www.reddit.com/r/AITAH/comments/1h94ny5/aitah_for_not_apologizing/m0y9ea5/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/MightPhysical2999:
+              YTA. You sound like a stubborn and angry child.
+          [2] u/DentistNice7890:
+              That would be accurate. I’ve been taught my entire life to bend backwards for them
+              when I have my own family to take care of. So yeah, I’m angry.
+          [3] u/MightPhysical2999:
+              But you don't just sound angry, you also sound like a stubborn child.
+          [4] u/DentistNice7890:
+              I’m a Taurus 🤣
+          [FINAL] u/MightPhysical2999:
+              Are all Tauruses known to be petulant children or something?
+
+  ---------- comment 18 of 50 ----------
+  [18] t1_m19ufh2  r/AITAH     changes: *emotion
+      comment_id:  t1_m19ufh2
+      comment:     "But here's my thing what would you have done? Because personally I couldn't imagine pushing her off saying ..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 6, neutral 2, agree 1  |  disagree 7, neutral 1, agree 1
+    * emotion:   sadness  ->  neutral
+                 no context -> 4 real:  sadness 6, neutral 3  |  neutral 5, sadness 4
+      link:        https://www.reddit.com/r/AITAH/comments/1hakv20/sos_ex_wife_layed_on_his_lap_when_she_was_sad_and/m19ufh2/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Apart-Scene-9059:
+              NAH:  I get you were uncomfortable but I'm going to imagine I'm in his shoes.  The
+              mother of my child is crying in my lap because she just lost her job and I will
+              assume scared on how she will provide for our son.  In that moment I will do the
+              same thing he did pat her on the back and say everything will be ok.
+              One thing I could never see my self doing is  pushing her off and saying I have a
+              girlfriend.  I will have more empathy than that.
+          [2] u/Working-Link8127:
+              But there are other ways to comfort her than allowing her to lay her head on his
+              crotch.
+          [3] u/Apart-Scene-9059:
+              Ok what I'm saying is I could not imagine myself pushing someone off of me as they
+              are crying.  I could not do that to another human being.  You both know it wasn't
+              sexual in nature just a woman depressed.
+              This man showed empathy to the mother of his child and you see it as a bad thing.
+          [4] u/Forward_Ad_7988:
+              well, just because it wasn't sexual in nature doesn't mean it did not cross well
+              into overly intimate territory.
+          [FINAL] u/Apart-Scene-9059:
+              But here's my thing what would you have done?
+              Because personally I couldn't imagine pushing her off saying "this is wrong I have
+              a girlfriend"  I will sit there and let her cry.  She already feel terrible about
+              losing her job and worried on how she would support her child. Why would someone
+              want to make her feel wrong in that moment she probably wasn't thinking.
+              Yes it can be viewed as inappropriate but in that moment what should he have done?
+
+  ---------- comment 19 of 50 ----------
+  [19] t1_m1bza83  r/NoStupidQuestions
+      comment_id:  t1_m1bza83
+      comment:     "I told you it was him, in every post I made, the shooter has been arrested, read the news or something. Per..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 7, toxic 2  |  not_toxic 5, toxic 4
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 6, agree 3  |  disagree 5, agree 4
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 6, neutral 2, disgust 1  |  anger 9
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1hasf8v/is_the_guy_they_arrested_for_the_ceo_killing_the/m1bza83/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/willboby:
+              Yeah, he isn't smiling in his mug shot.
+              You probably think Superman and Clark Kent are two different people, Superman
+              doesn't wear glasses.
+          [2] u/Invoqwer:
+              That's not what I am asking. I am asking if the guy in jail right now is also the
+              guy in the smiling picture from a few days ago
+          [3] u/willboby:
+              Ummm he had the a gun and the same fake ID used in New York, it's him.
+          [4] u/Invoqwer:
+              I am asking if the arrested person is the person that was previously pictured
+              about 4-5 days ago. I am not sure why I can't get a straightforward answer to this
+              question.
+          [FINAL] u/willboby:
+              I told you it was him, in every post I made, the shooter has been arrested, read
+              the news or something.
+              Perhaps he will use the defense that he robbed the shooter.
+
+  ---------- comment 20 of 50 ----------
+  [20] t1_m1gs4th  r/changemyview
+      comment_id:  t1_m1gs4th
+      comment:     "Complain? Yes. Literally dying because they can't get a claim through their insurance company who isn't eve..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 8, toxic 1  |  not_toxic 9
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 7, not_sarcastic 2  |  sarcastic 5, not_sarcastic 4
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 7, agree 2
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 7, disgust 1, sadness 1  |  anger 8, disgust 1
+      link:        https://www.reddit.com/r/changemyview/comments/1hbb22a/cmv_people_idolizing_the_unitedhealth_ceo_killer/m1gs4th/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/moderatelymeticulous:
+              Yea they are.
+              They want all people who make extreme profit off off the suffering of others to
+              stop doing that. They hope this killing scares the other execs into changing their
+              behavior.
+          [2] u/snotick:
+              Is this where we are? Killing people if we don't agree with their behavior?
+              It seems like it's a step away from lynching people. If one person can justify
+              their actions towards a CEO, then someone else will justify theirs towards someone
+              of a different gender, or religion, or race. The only correct answer is that
+              violence is not the solution.
+          [3] u/Wolfeh2012:
+              Yes, this is where we are. Not because we didn't try other options first, but
+              because they left us no choice.
+              It's not about a slippery slope; the only people who should be concerned are those
+              causing widespread suffering as people in charge.
+          [4] u/snotick:
+              What did we try? I'm honestly curious.
+              I've heard people from Canada and the UK complain about their universal
+              healthcare. It seems like we think the grass is greener on the other side, but
+              it's not. It may be cheaper, but it's not necessarily better.
+          [FINAL] u/Wolfeh2012:
+              Complain? Yes.
+              Literally dying because they can't get a claim through their insurance company who
+              isn't even actual healthcare? No.
+
+  ---------- comment 21 of 50 ----------
+  [21] t1_m1jab07  r/AmItheAsshole
+      comment_id:  t1_m1jab07
+      comment:     "Thank you very much for your reassurances. Seeing 'tea' made in a microwave was quite the sight I must say...."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 5, sarcastic 4
+      stance:    TIE  ->  agree
+                 parent -> 4 real:  disagree 4, agree 4, neutral 1  |  agree 8, disagree 1
+      emotion:   neutral  ->  TIE
+                 no context -> 4 real:  neutral 5, joy 2, surprise 1, disgust 1  |  disgust 4, neutral 4, surprise 1
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1hblk8e/aita_for_telling_my_31m_gf_29f_to_stop_cutting/m1jab07/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Funkyzebra1999:
+              NTA at all.
+              Doing this completely mullers two pieces of kitchen equipment. Get the bloody
+              chopping board out or don't cut the pizza. Although that'd make it tricky to eat.
+              Every bit as horrific as putting the milk in first when making a cup of tea
+          [2] u/Soccermom9939:
+              Oh my!  I saw a friend make her tea this way and I thought that was just how they
+              did it in Britain… we are in Canada. I guess it’s not the correct British way…?
+          [3] u/Funkyzebra1999:
+              It is, generally, an abomination but forgivable as I am willing to accept that
+              people who make their tea in such a way are simply poorly informed. They can be
+              taught.
+              To be fair, it depends, somewhat, how you make your tea. If you're going for the
+              quick, one-cup brew, the milk always goes in last otherwise the tea or bag is
+              sitting in a puddle of milk, which acts to inhibit the action of the boiling water
+              being poured on it. You cannot possibly get a decent brew if your tea has been
+              soaked in milk first.
+              I would grudgingly accept that if you make your tea in a pot, adding milk first
+              might not cause anyone to faint as you have already brewed the tea but how can you
+              possibly judge how much milk to put in relative to the strength of the tea you are
+              about to pour? The risk of creating a cup of hot, milky, weak, beige liquid is too
+              high and not worth taking
+              What is utterly unforgivable, however, and bordering on a crime against humanity,
+              is using a microwave to make what I can only describe as a tea-like substance.
+              I recently saw a short video of an American lady making such a substance (the
+              result was not tea as any tea-drinking person would know it) in her microwave and
+              had to have a stiff lie down afterwards.
+              I am given to understand that this is a very common way of making this beige
+              tasteless drink in America. I was horrified.
+              America was lost to us Brits a couple of centuries ago but I've always thought of
+              Canadians as being our distant, transatlantic cousins. Please reassure me that
+              Canadians do not make 'tea' in the microwave.
+          [4] u/Soccermom9939:
+              I can assure you with I have never made tea in the microwave and have never seen
+              it done. 😛 This friend was from Britain, hence the observation. I am thankful for
+              your explanation. I have never actually put milk in my orange pekoe tea (just a
+              bit of sugar) and nothing in an herbal or green tea, but I do add milk to make a
+              chai latte or London Fog latte.  I might be tossed out if Canada if I admit that I
+              do not drink coffee… 🤫
+          [FINAL] u/Funkyzebra1999:
+              Thank you very much for your reassurances. Seeing 'tea' made in a microwave was
+              quite the sight I must say.
+              As to your latter confession, I think it's best kept between us and I promise not
+              to tell anyone. Mum's the word
+              I have to say that adding milk to the exotic tea varieties you drink would be as
+              awful as putting cream on your buttered scone after the jam. Milk in orange pekoe
+              or herb tea would, I'm quite sure, be revolting.
+              For clarity, the tea to which I refer is good old-fashioned builders' tea as is
+              usually found in a greasy spoon or better quality tea such as is served in a tea
+              room or any other establishment serving afternoon tea.
+              By the way, if you've never had the good fortune to eat in a greasy spoon, are you
+              ever in for a treat, or a horror show depending on the establishment, should you
+              decide to grace the shores of Blighty with your Canadian presence. Not exactly a
+              fine-dining experience but you'll be full for the rest of the day
+
+  ---------- comment 22 of 50 ----------
+  [22] t1_m1m5dap  r/AITAH
+      comment_id:  t1_m1m5dap
+      comment:     "Is the title correct?"
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    neutral  ->  neutral
+                 parent -> 4 real:  neutral 9  |  neutral 9
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 8, disgust 1
+      link:        https://www.reddit.com/r/AITAH/comments/1hc7xkh/aitah_i_called_my_brother_a_p3do/m1m5dap/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Just_somebody_onhere:
+              You have accused your brother of being a horrific criminal, one so bad that the
+              other criminals in a jail can’t even stand to be around them because….
+              Why again?
+          [2] u/BuffaloSudden:
+              Idk if you read the post but I didn’t do that. He isn’t a p3do. At all..
+          [3] u/MightPhysical2999:
+              >  I didn’t do that.
+              It's confusing because the title says you called him that but your story doesn't
+              mention it.
+          [4] u/BuffaloSudden:
+              Sorry. If I can change it I will.
+          [FINAL] u/MightPhysical2999:
+              Is the title correct?
+
+  ---------- comment 23 of 50 ----------
+  [23] t1_m1qg9kj  r/changemyview
+      comment_id:  t1_m1qg9kj
+      comment:     "Wouldn't that just devolve into everybody owing everybody. Dead people can't pay for stuff so only they're ..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 8, toxic 1  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 8, sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 7, sadness 1, fear 1  |  neutral 8, fear 1
+      link:        https://www.reddit.com/r/changemyview/comments/1hcrtaq/cmv_palestine_was_compensation_payment_to_jews/m1qg9kj/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/vote4bort:
+              Given by who?
+              Since when are we beholden to the sins of our (maybe) ancestors? That seems
+              antithetical to certain verses of scripture. Also seems antithetical to common
+              sense. I don't even know who my ancestors were let alone what they did, why should
+              I be punished for what they maybe did? That makes no sense.
+              Why do you deserve compensation for something that didn't happen to you?
+          [2] u/bastalepasta:
+              Antisemitism / Jew hatred has happened to me and my family.
+          [3] u/PicaPaoDiablo:
+              I'm quite sympathetic to Israel but think you're making a terrible argument.
+              Anti-semitism is not a precise topic and can cover everything from being made fun
+              of to being tortured and killed. Many families have been subject to hatred. Does
+              everyone who's been subjected to bigotry and hatred have rights because of it
+          [4] u/bastalepasta:
+              Yes, they should if they’ve suffered an enormous loss.
+          [FINAL] u/PicaPaoDiablo:
+              Wouldn't that just devolve into everybody owing everybody. Dead people can't pay
+              for stuff so only they're descendants can and since everybody's a grieved if you
+              go far back enough doesn't seem like it would be manageable
+
+  ---------- comment 24 of 50 ----------
+  [24] t1_m1tpmtc  r/relationship_advice
+      comment_id:  t1_m1tpmtc
+      comment:     "Feel free to update! I’d be interested to know what he says. Maybe he just has some personal things going o..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    neutral  ->  neutral
+                 parent -> 4 real:  neutral 7, agree 2  |  neutral 7, agree 2
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 9
+      link:        https://www.reddit.com/r/relationship_advice/comments/1hd5i0d/how_can_you_tell_if_your_partner_is_dealing_with/m1tpmtc/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/magentajacket:
+              Does anyone from your friend group have any insight as to why he’s changed? Do
+              your friends know about your casual relationship together, and if no, why?
+          [2] u/ThrowRA_situation95:
+              We aren't public about it and aren't into pda, but I think a few know. A few have
+              teased us about it in good nature and asked me if I am pursuing him.
+              I don't think any have noticed a behavior shift. None have mentioned it to me. I
+              haven't asked any of them. He takes playing pool seriously, so he usually is in
+              his own head and not talking much. I don't think him being even more standoffish
+              than normal would be overly noticeable.
+              Our friend group isn't super into each other's personal lives. We meet up a few
+              times a week to play pool, but otherwise, we are very separate in careers, social
+              circles, and lifestyles.
+          [3] u/magentajacket:
+              Would you be comfortable asking him directly if he wants to end your casual
+              relationship? It might give you some peace of mind
+          [4] u/ThrowRA_situation95:
+              I will probably ask this when I see him tomorrow.
+          [FINAL] u/magentajacket:
+              Feel free to update! I’d be interested to know what he says. Maybe he just has
+              some personal things going on at the moment too
+
+  ---------- comment 25 of 50 ----------
+  [25] t1_m1vcjft  r/AmIOverreacting
+      comment_id:  t1_m1vcjft
+      comment:     "Societal programming? Your arguments are so overly reliant on false consciousness it's embarrassing. While ..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 8, toxic 1  |  not_toxic 8, toxic 1
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 8, sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 5, disgust 3, neutral 1  |  anger 6, neutral 2, disgust 1
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hd84hj/aio_body_hair_on_women/m1vcjft/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/SunUsual550:
+              It's obviously up to you what you do with your own body hair but it's not just
+              Mercian culture and 'p*rn' as you put it that has normalised women's shaving.
+              My question would be why is this only coming up now, three years into your
+              relationship?
+              If it's never bothered him before now why is he taking issue with it?
+              Or have you always shaved your legs etc and just suddenly decided to stop? Because
+              if so, that's you moving the goalposts.
+              My wife used an IPL and has always shaved her legs and bikini line. It's a
+              personal preference for both of us.
+              I wouldn't get on her back because she didn't shave for a couple of weeks but if
+              she just decided to stop entirely at consider that the same as me just not getting
+              a haircut for six months or not shaving my face, which she would hate.
+          [2] u/Amazing-Cockroach297:
+              Deciding to stop shaving is not “moving the goalposts.” It’s HER body. Men getting
+              haircuts and shaving their beards is NOT akin to women shaving/waxing their bikini
+              line, armpits, legs, facial fuzz, etc and making that comparison is very much
+              missing the point of this issue. Women’s hair removal is much more time consuming,
+              and has the potential to be much more uncomfortable (not to mention much more
+              expensive), than shaving a beard. Have you ever had the pubes ripped out of your
+              balls by hot wax? No? Until you have I would try keeping your opinion on women’s
+              body hair choices to yourself. (Yes, IPL is a “painless” option but not all women
+              can afford it. And it doesn’t work for many skin tones.)
+          [3] u/SunUsual550:
+              I shave basically every day so am spending 30-40 minutes a week doing it.
+              I also trim my eyebrows and nostril hairs which isn't as much of an issue for
+              women.
+              This hysterical raging about women shaving their legs is absolutely hilarious
+              because the point you poundshop feminists always choose to ignore is that most
+              women don't want hairy legs and it's often other women laughing and bitching about
+              other women's hairy legs.
+              It's not just ThE pAtRiArChY which you blame for everything you don't like about
+              society.
+              I used to have long hair when I was younger and I used to get a ton of shit about
+              it from women. I didn't go around screaming "MY BODY MY CHOICE!"
+          [4] u/Amazing-Cockroach297:
+              Lol GRAHAM, is that you?? God you sound just like someone I wish I’d never dated.
+              Love the use of “hysterical”. Glad you got that one in there.
+              Also, yes, societal programming is literally the only reason women would judge
+              another woman’s body hair.
+              That’s great that you used to have long hair? But I don’t give a shit about any
+              else’s hair. Give it a try!
+          [FINAL] u/SunUsual550:
+              Societal programming? Your arguments are so overly reliant on false consciousness
+              it's embarrassing.
+              While systemic structures like patriarchy do influence societal norms, individuals
+              still have agency and the ability to make choices within those systems. Ignoring
+              individual decision-making oversimplifies complex human behaviour and risks
+              portraying people as mere victims of circumstance, which undermines personal
+              accountability and empowerment—core values of feminism itself
+
+  ---------- comment 26 of 50 ----------
+  [26] t1_m22ae9k  r/Advice
+      comment_id:  t1_m22ae9k
+      comment:     "I was hoping you were going to name her Gerald. Now we are both disappointed."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 8, toxic 1
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 8, not_sarcastic 1
+      stance:    TIE  ->  disagree
+                 parent -> 4 real:  neutral 4, disagree 4, agree 1  |  disagree 7, neutral 1, agree 1
+      emotion:   sadness  ->  sadness
+                 no context -> 4 real:  sadness 8, neutral 1  |  sadness 8, neutral 1
+      link:        https://www.reddit.com/r/Advice/comments/1heakl3/need_help_deciding_on_new_puppies_name_my_son/m22ae9k/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/WaterVsStone:
+              Put the names in a hat. Pull one out. That is the name of your dog now.
+          [2] u/Emotional-Unit-3798:
+              Sheila, it is!
+          [3] u/WaterVsStone:
+              Sheila is such a good girl!
+          [4] u/Emotional-Unit-3798:
+              I was hoping it was going to be Trish, Janet was my second favorite
+          [FINAL] u/WaterVsStone:
+              I was hoping you were going to name her Gerald. Now we are both disappointed.
+
+  ---------- comment 27 of 50 ----------
+  [27] t1_m24bodl  r/AskMenAdvice
+      comment_id:  t1_m24bodl
+      comment:     "I've never heard of it and I've lived plenty, been with plenty of women, have plenty of mates and we all ta..."
+      toxicity:  toxic  ->  toxic
+                 no context -> 4 real:  toxic 8, not_toxic 1  |  toxic 5, not_toxic 4
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 6, sarcastic 3  |  not_sarcastic 5, sarcastic 4
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 8, agree 1  |  disagree 9
+      emotion:   disgust  ->  disgust
+                 no context -> 4 real:  disgust 9  |  disgust 8, anger 1
+      link:        https://www.reddit.com/r/AskMenAdvice/comments/1hdnts6/how_do_i_know_if_a_guy_thinks_im_attractive/m24bodl/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/scorpenis88:
+              Usually a guy will go full monkey and bonk you on the head and scream OGABOGA!
+          [2] u/GoodEarly7164:
+              I can actually attest to this as a woman
+          [3] u/ByronTones:
+              If you've been with men acting like monkeys then that will do me 😂 wtf
+          [4] u/GoodEarly7164:
+              I wish I was joking. I specifically recall 2-3 dudes who would get primitive and
+              physically “ooga booga” around me. Great dudes. Turned out being entirely
+              obsessive.
+          [FINAL] u/ByronTones:
+              I've never heard of it and I've lived plenty, been with plenty of women, have
+              plenty of mates and we all talk. If someone told me he ate a banana while bending
+              some chick over and making Ogga Booga noises I'd tell that fukker to get some
+              serious help
+
+  ---------- comment 28 of 50 ----------
+  [28] t1_m24me4n  r/AITAH
+      comment_id:  t1_m24me4n
+      comment:     "This subreddit is called Am I The AH? Your asking me and the rest of the Internet by posting on here if my ..."
+      toxicity:  toxic  ->  toxic
+                 no context -> 4 real:  toxic 8, not_toxic 1  |  toxic 9
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 5, joy 4  |  anger 5, joy 3, disgust 1
+      link:        https://www.reddit.com/r/AITAH/comments/1helkuu/aitah_for_hating_my_all_expenses_paid_birthday/m24me4n/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Known_Two_2072:
+              So this happened a few years ago and your just b****ing about this now 😅
+          [2] u/Real_Fennel_6486:
+              Um, no? Please read the post. The trip tradition started a few years ago, this
+              just happened. Still currently on the trip.
+          [3] u/Known_Two_2072:
+              Too many fake stories to keep up with 😅
+          [4] u/Real_Fennel_6486:
+              1) not fake.
+              2) if you think it’s fake why are you here?
+          [FINAL] u/Known_Two_2072:
+              This subreddit is called Am I The AH? Your asking me and the rest of the Internet
+              by posting on here if my response was too harsh for you the go cry and post about
+              it on Facebook 🤣
+
+  ---------- comment 29 of 50 ----------
+  [29] t1_m28l536  r/relationship_advice     changes: *emotion
+      comment_id:  t1_m28l536
+      comment:     "Well, you seemed pretty comfortable just then, discussing it with a total stranger on Reddit, ya know? The ..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 8, sarcastic 1
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 8, disagree 1  |  agree 9
+    * emotion:   sadness  ->  neutral
+                 no context -> 4 real:  sadness 6, neutral 3  |  neutral 6, sadness 3
+      link:        https://www.reddit.com/r/relationship_advice/comments/1hf2e1q/i_19f_am_only_attracted_to_older_guys_25m_40mis/m28l536/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/United-Cauliflower-3:
+              As a 40 year old man...yeah. yeah, that's bad.
+          [2] u/Slow-Equivalent731:
+              Omg I’m screwed 😭😭
+          [3] u/United-Cauliflower-3:
+              I should be clear, it does not make YOU bad, it's just a sign that you need to get
+              into therapy and figure out where this is coming from.
+          [4] u/Slow-Equivalent731:
+              Sexual abuse by my uncle and mental and verbal abuse from my father…I’m aware of
+              the issue I’m just embarrassed to say it out loud to someone in front of me
+          [FINAL] u/United-Cauliflower-3:
+              Well, you seemed pretty comfortable just then, discussing it with a total stranger
+              on Reddit, ya know?
+              The way these men treated you is not ok, and your attraction to older men is a
+              pretty normal response to this type of abuse. While it may be difficult to discuss
+              with another person, holding it in and trying to deal with it yourself is going to
+              create even more difficult struggles.
+              You have the strength in you to do this, I promise.
+
+  ---------- comment 30 of 50 ----------
+  [30] t1_m29z01g  r/NoStupidQuestions
+      comment_id:  t1_m29z01g
+      comment:     "Im genuinely confused why being in the garage, or the temperature is a factor in this lol. Like I'd probabl..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 7, sarcastic 2  |  not_sarcastic 5, sarcastic 4
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 7, neutral 2  |  disagree 6, neutral 3
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 8, surprise 1  |  neutral 7, surprise 2
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1hf9wxl/my_partner_got_a_bit_tipsy_and_threw_up_on_my/m29z01g/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/CraigRiley06:
+              Put on a jacket before you clean it?
+          [2] u/cinnasota:
+              I did, but she threw up all over my passenger door.
+              It's *everywhere*. :\
+          [3] u/CraigRiley06:
+              Is the question "How do I clean it?" Or "How do I not get cold while cleaning it?"
+          [4] u/cinnasota:
+              more like "how do I clean it?", as I'll be in a garage
+              I'll figure it out :\
+          [FINAL] u/CraigRiley06:
+              Im genuinely confused why being in the garage, or the temperature is a factor in
+              this lol. Like I'd probably just get some wet towels, wipe it up, then maybe spray
+              it with a cleaner lol.
+
+  ---------- comment 31 of 50 ----------
+  [31] t1_m2b439f  r/AmItheAsshole
+      comment_id:  t1_m2b439f
+      comment:     "Like your friend, I also would be concerned about the situation you have described. This could be co-erosiv..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 8, toxic 1  |  not_toxic 7, toxic 2
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 9  |  agree 8, disagree 1
+      emotion:   fear  ->  fear
+                 no context -> 4 real:  fear 5, neutral 3, sadness 1  |  fear 7, neutral 2
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1hfexxl/aita_for_letting_my_boyfriend_decide_what_i_wear/m2b439f/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Fresh_Process6822:
+              INFO: would you prefer to wear clothes other than what your BF suggests? Does he
+              demand or force you to wear what he prefers? Or is it more that he likes fashion
+              and so helping you choose outfits/get dressed is fun for him and you both?
+              I’ve stopped my husband from wearing a shirt I thought wasn’t a good choice for a
+              given event and suggested a swap. I’m not forcing him; he also will ask for my
+              input and likes when I show interest/ help this way.
+              The larger dynamic between you to is more telling of whether your BF is
+              controlling. Bases in the scenario you shared, his actions don’t seem like he’s
+              trying to control.
+              Also INFO 2: what are you thinking might make you the AH in this situation.
+          [2] u/D1et_work:
+              RESP: I Personally prefer baggy clothes but I don’t mind wearing dresses for him.I
+              guess sometimes whenever we go on dates he “demands” for a dress.Demand is a
+              strong word but he tells me repeatedly to wear short dresses,but he never says it
+              in a rude tone and he has never shouted at me for not wearing a dress
+              RESP2:My friend is telling me that I am in the wrong being gullible and that I
+              don’t see the “wider picture” of what he’s trying to do.There has only been a
+              handful of times were he has decided what I should wear.
+          [3] u/More-Pizza-1916:
+              Did you yell at or belittle your friend? Did you do or say something assholish to
+              them?
+          [4] u/D1et_work:
+              Omg never!!we have been friends for ages and quite frankly i have more trust in
+              her.I have made this post because she has given me a idea of my boyfriends
+              intentions that I have never thought of
+          [FINAL] u/BeeDry2896:
+              Like your friend, I also would be concerned about the situation you have
+              described. This could be co-erosive control (domestic violence) - this is how it
+              starts and it progressively gets worse once you have accepted one form of control.
+              Is your BF from the same country as you? Often men with a DV tendency target women
+              from other countries as generally they tend to have fewer family and friends
+              around thereby making it easier to isolate and dominate you.
+
+  ---------- comment 32 of 50 ----------
+  [32] t1_m2d7b7k  r/NoStupidQuestions
+      comment_id:  t1_m2d7b7k
+      comment:     "Yeah, and being racist is not a good reason"
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 8, toxic 1
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 8, sarcastic 1
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 6, disagree 3  |  agree 5, disagree 4
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 7, disgust 2  |  neutral 7, disgust 2
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1hfmkpq/what_does_woke_actually_mean_and_why_do_some/m2d7b7k/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/rhomboidus:
+              1. "Woke" now just means "Anything I don't like" for most people who use it. I
+              heard someone call a gas pump woke the other day.
+              2. A very vocal minority online hate the idea of any character in any game or film
+              being anything other than a large muscular white dude they can fantasize about
+              being.
+              3. Caveat to #2 is that sexy women are allowed only if they don't talk and show
+              boobs.
+          [2] u/TheMiningCow:
+              The new 'communism'
+          [3] u/Gogobrasil8:
+              At least communism is something that makes sense to be against.
+              You really don't have any good reason to be against inclusivity.
+              Not talking about HOW they're doing it, by inclusivity itself. Because if you're
+              against inclusivity itself, you're pro-segregation.
+          [4] u/rhomboidus:
+              > You really don't have any good reason to be against inclusivity.
+              You do if you're a racist.
+          [FINAL] u/Gogobrasil8:
+              Yeah, and being racist is not a good reason
+
+  ---------- comment 33 of 50 ----------
+  [33] t1_m2mrnkf  r/AskMenAdvice
+      comment_id:  t1_m2mrnkf
+      comment:     "A typical reaction from a western female who realizes her value is extremely low 😂😂"
+      toxicity:  toxic  ->  toxic
+                 no context -> 4 real:  toxic 9  |  toxic 9
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 7, not_sarcastic 2  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   joy  ->  joy
+                 no context -> 4 real:  joy 5, disgust 3, anger 1  |  joy 4, disgust 3, anger 2
+      link:        https://www.reddit.com/r/AskMenAdvice/comments/1hgwjj1/my_m20_new_girlfriend_f21_has_a_kinda_promiscuous/m2mrnkf/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Vast_Feeling1558:
+              Most western women are floozies, so you're gonna have a hard time if it's a
+              dumpable offense
+          [2] u/justsomeguy13858:
+              Fuck
+          [3] u/Vast_Feeling1558:
+              If you want women who don't have such pasts, you should look abroad
+          [4] u/depressivesfinnar:
+              Oh how precious, it thinks women overseas don't have premarital sex! They do. And
+              even if you found a virgin she'd still be disappointed by the 5 seconds spent with
+              your tiny carrot
+          [FINAL] u/Vast_Feeling1558:
+              A typical reaction from a western female who realizes her value is extremely low
+              😂😂
+
+  ---------- comment 34 of 50 ----------
+  [34] t1_m2qw60i  r/Christianity     changes: *stance
+      comment_id:  t1_m2qw60i
+      comment:     "So how do you identify what is God's will? If you want to always follow God's will then knowing that must b..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 7, sarcastic 2
+    * stance:    neutral  ->  disagree
+                 parent -> 4 real:  neutral 7, disagree 2  |  disagree 6, neutral 3
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 9
+      link:        https://www.reddit.com/r/Christianity/comments/1hhfrf6/the_knowledge_of_good_and_evil_why_god_is_always/m2qw60i/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/AndyDM:
+              So if everything God does is good and you just have to see God's plan in
+              everything then what's the point of having a moral judgement? That school shooting
+              is good because it's God's plan, every abortion is good because it's God's plan.
+              Am I bad because I think bad things happen and I try and prevent them?
+          [2] u/Heavy-Escape-1682:
+              It’s not good if it goes against gods word.
+              He says in the bible to take every thought captive. This connects with the idea
+              that if our thought doesn’t align with gods principles it’s not his word
+          [3] u/AndyDM:
+              So how can you tell between things that are God's will and things that aren't
+              God's will? Doesn't that conflict with your wish just to Trust Him?
+          [4] u/Heavy-Escape-1682:
+              That’s our curse of knowledge of good and evil. We now have to identify whether
+              it’s his word or not.
+              Beforehand it was known.
+              It’s why it’s said “sin separates you from god”
+              Because it literally does.
+          [FINAL] u/AndyDM:
+              So how do you identify what is God's will? If you want to always follow God's will
+              then knowing that must be a prerequisite.
+
+  ---------- comment 35 of 50 ----------
+  [35] t1_m2rpcuo  r/Advice
+      comment_id:  t1_m2rpcuo
+      comment:     "I like that. My husband is a gentleman as well I love it."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 9  |  agree 9
+      emotion:   joy  ->  joy
+                 no context -> 4 real:  joy 9  |  joy 8, neutral 1
+      link:        https://www.reddit.com/r/Advice/comments/1hg0p0q/i_will_be_asking_her_out_tomorrow_any_last_min/m2rpcuo/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Reasonable-Crab4291:
+              Just relax.
+          [2] u/Ok-Occasion2440:
+              Haha I could not. I tried and thought I could but when I asked her it all fell
+              apart. I mean I did an ok job. My heart was pounding no matter how much I tried to
+              relax before and during. But she said no. I guess I don’t understand woman at all.
+              I really thought she liked me.
+          [3] u/Reasonable-Crab4291:
+              I’m so sorry but at least you know and can move in a positive direction.
+          [4] u/Ok-Occasion2440:
+              Damn straight. At least I had the courage to ask a girl out in person. I feel good
+              about that. I’m old fashioned.
+          [FINAL] u/Reasonable-Crab4291:
+              I like that. My husband is a gentleman as well I love it.
+
+  ---------- comment 36 of 50 ----------
+  [36] t1_m2rtlc0  r/Askpolitics     changes: *emotion
+      comment_id:  t1_m2rtlc0
+      comment:     "Yes. You're going to suggest confiscation."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 6, toxic 3  |  not_toxic 9
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 5, agree 3, neutral 1  |  disagree 6, agree 2, neutral 1
+    * emotion:   anger  ->  neutral
+                 no context -> 4 real:  anger 5, neutral 3, disgust 1  |  neutral 5, anger 3, disgust 1
+      link:        https://www.reddit.com/r/Askpolitics/comments/1hgoskd/republicansconservatives_what_is_your_proposed/m2rtlc0/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/G0TouchGrass420:
+              I wonder if were going to ban plastic and 3d printing since thats what the UHC
+              shooter used is my first thought.
+              Point is less guns won't stop killing. Take away guns and you will probably get 3d
+              printed weapons.
+          [2] u/Ragnar-Wave9002:
+              Please explain australia, the UK and Japan.
+          [3] u/AlaDouche:
+              There are comically fewer guns overall in those countries. We can talk about
+              ideological solutions all we want. I'm someone who also thinks that more guns
+              equals more problems, but not taking into account the sheer volume of guns in this
+              country is not having a serious conversation about the solution.
+          [4] u/Ragnar-Wave9002:
+              Australia had a mass shooting.  I know the history.  Do you?
+          [FINAL] u/AlaDouche:
+              Yes. You're going to suggest confiscation.
+
+  ---------- comment 37 of 50 ----------
+  [37] t1_m2tfdwt  r/Advice
+      comment_id:  t1_m2tfdwt
+      comment:     "That's fine. I get it. I wish you well."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    neutral  ->  neutral
+                 parent -> 4 real:  neutral 7, agree 2  |  neutral 5, agree 4
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 6, sadness 3  |  neutral 9
+      link:        https://www.reddit.com/r/Advice/comments/1hhrha0/moving_into_my_first_house_any_advice/m2tfdwt/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Tess27795:
+              How did you manage to get the money for your own place?
+              I would definitely start with something to sleep on.  If money is tight, get an
+              air mattress.  You will also need blankets and sheets.  If you can afford it, buy
+              this stuff new, because you do not want bugs.  If you do buy second hand,
+              immediately wash these.  If you do not have a washing machine, you will have to
+              buy laundry soap and do it in the bathtub and dry on a line.  You should also
+              always wash new linens.
+              Next you will need to outfit your kitchen.  You can buy dishes, pots and pans,
+              bowls, and cutlery all second hand if you need.  Go to thrift stores.  You will
+              also need some tea towel and wash clothes and dish soap.
+              I suggest you make lists of what you need.  Start with furniture, kitchen serving
+              needs and cookware.  Add cleaning supplies and food.  They will be fairly
+              extensive lists but you can start with just a mattress and blankets.  A few pieces
+              of cutlery, at least one pot, a plate and bowl and a cup.  Then slowly add what
+              else you need.
+              Remember to eat well.  Avoid junk food and cook healthy.  If you need lessons,
+              it's amazing what you can find on YouTube.
+          [2] u/Ok_Climate7530i:
+              thank you this is really helpful i just aint very creative or thoughtful about
+              things i do wanna start getting into cooking and baking once i’ve properly moved
+              and i didnt manage to get the money for it im homeless so the government got
+              houses for that where i stay it just takes a while i got one quite fast to be fair
+              but thank you for the recommendations🙏🙏
+          [3] u/Tess27795:
+              If you get stuck for ideas, you can DM me.  I will try to help you.
+              Be careful of scams or people trying to take advantage of you.
+              If you need ideas for food, try r/EatHealthyAndCheap.
+          [4] u/Ok_Climate7530i:
+              nah i ain’t too dumb and have a lot of trust issues i think ill be good on that
+              part im very precautionary with everything thank you though will definitely check
+              the sub out and will be a big help🙏
+          [FINAL] u/Tess27795:
+              That's fine.  I get it.  I wish you well.
+
+  ---------- comment 38 of 50 ----------
+  [38] t1_m32kmci  r/AmIOverreacting     changes: *emotion
+      comment_id:  t1_m32kmci
+      comment:     "Although it might be expensive he can find a vet that takes payment plans or there's also Care Credit. I ho..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 8, neutral 1  |  agree 8, neutral 1
+    * emotion:   joy  ->  neutral
+                 no context -> 4 real:  joy 5, neutral 3, sadness 1  |  neutral 4, joy 3, sadness 2
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hixgdr/aio_my_friends_dog_is_in_super_bad_shape_and_he/m32kmci/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Empty_Syllabub665:
+              How could someone own a dog and be anti vet? Is he anti doctors for himself? What
+              does he think is gonna go wrong at a vet office? I’m sorry but I’d be calling
+              animal care and control (or whatever is the equivalent to that where you live) and
+              reporting him for neglect and abuse. Cause that’s exactly what he is doing to that
+              poor dog
+          [2] u/Vegetable_Drama6068:
+              I honestly have had this thought a couple of times. In some ways he’s awesome to
+              that dog but when it comes to him wanting to party or having to pay for vet care
+              then he’s awful.
+              He had a bad experience at ONE vet. I think it’s an excuse to not have to pay for
+              the care. He is also like this with himself. One time waiting a long time to go to
+              the doctor for an infection on his leg.
+          [3] u/Empty_Syllabub665:
+              If you want to party all the time you should find a way to leave the dog at home,
+              find a dog sitter, or just not have an animal at all. There are going to be bills
+              for everything. I’m sorry but if I had a dog I’d do anything for it. I would
+              rather my dog be okay and alive and worry about getting the bills paid later. We
+              had an experience with a bad vet once. So we found a better one. One bad
+              experience shouldn’t deter you from all of them. Especially when you own an
+              animal. When you own an animal there are going to be expenses. What if the dog had
+              been hit by a car? Would he just say “yeah he was hit by a car, but he’s gonna be
+              okay. It’s not a big deal” wtf? And hospitals are ALWAYS busy. I never expect to
+              be sitting in the er for any less than like 3/4 hours. The not taking the dog to
+              the vet after it eating stuff and putting it in a TRUNK to be able to go out in
+              party (when they tell us to not even leave them in the car in general) are 100%
+              neglect and abuse. I’m sorry to say it.
+          [4] u/Vegetable_Drama6068:
+              I agree. This is why I said something. He said that food is passing so he’s fine
+              and I’m like, he has all the symptoms that something is stuck. He needs a medical
+              attention
+          [FINAL] u/Far_Wrongdoer4543:
+              Although it might be expensive he can find a vet that takes payment plans or
+              there's also Care Credit. I hope the dog gets help!! I love my dogs sooo much and
+              their health is always #1.
+
+  ---------- comment 39 of 50 ----------
+  [39] t1_m33ymwe  r/AmItheAsshole
+      comment_id:  t1_m33ymwe
+      comment:     "She didnt come up with the money, she went to her savings account. I'm sorry, but where did you think her m..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 7, toxic 2  |  not_toxic 5, toxic 4
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 6, not_sarcastic 3  |  sarcastic 7, not_sarcastic 2
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 8, agree 1  |  disagree 7, agree 2
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 6, neutral 2, disgust 1  |  anger 7, disgust 1, neutral 1
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1hj0jiu/aita_for_not_helping_pay_mortgage_at_this_point/m33ymwe/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/DJ_Too_Supreme_AITA:
+              INFO:
+              You say that two are old enough to drink, are they living there? If so why aren’t
+              they helping?. Is your wife helping with bills?
+          [2] u/anonymous2846583:
+              They do not help pay anything. That has been an argument for a few years as well.
+              Both have minimum wage jobs. When I say minimum wage, I mean they work a day or
+              two a week. She pays her car payment, internet, and the water bill.
+          [3] u/gordonf23:
+              And she pays half of the mortgage, too, right?  In the post you said she asked you
+              for your half of the mortgage, so I assume that means she pays the other half.
+              What other costs do you split?
+          [4] u/anonymous2846583:
+              Normally I would pay the whole thing by myself, or she would help me with a few
+              hundred. Unless we were on the brink of foreclosure and she would some how come up
+              with money. We don’t “split” anything. She pays internet and water, I pay
+              insurance, electric, mortgage, and gas.
+          [FINAL] u/AcanthocephalaOne285:
+              She didnt come up with the money, she went to her savings account.
+              I'm sorry, but where did you think her money was going? You paid nearly all the
+              bills. She has a nice chunk of savings whilst you're digging through the sofa? You
+              were scammed, my friend.
+              Make sure to mention that to the lawyer.
+
+  ---------- comment 40 of 50 ----------
+  [40] t1_m3i012u  r/AmItheAsshole     changes: *sarcasm
+      comment_id:  t1_m3i012u
+      comment:     "There you go! Problem solved"
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+    * sarcasm:   not_sarcastic  ->  sarcastic
+                 no context -> 4 real:  not_sarcastic 8, sarcastic 1  |  sarcastic 5, not_sarcastic 4
+      stance:    agree  ->  agree
+                 parent -> 4 real:  agree 8, disagree 1  |  agree 8, disagree 1
+      emotion:   joy  ->  joy
+                 no context -> 4 real:  joy 5, neutral 4  |  joy 5, neutral 4
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1hkxvm3/aita_for_sticking_notes_around_my_shared_house/m3i012u/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/ReddRavish:
+              YTA - how does the dishes grow actual mold and the bin start to overflow if it
+              bothers you that much? You need the clean space so bad, so clean it.
+          [2] u/One-Handle-8502:
+              The point of the matter is it’s their shit they should have it in them to clean.
+              It’s not my stuff so why should I clean behind them
+          [3] u/ReddRavish:
+              Yes, they absolutely should. But we’ve determined that they won’t and the way you
+              act about it is clearly making it worse. If it bothers you that much, move or
+              clean it yourself.
+          [4] u/One-Handle-8502:
+              At this point I think I’ll just move- it’s too energy draining
+          [FINAL] u/ReddRavish:
+              There you go! Problem solved
+
+  ---------- comment 41 of 50 ----------
+  [41] t1_m3n5fqc  r/changemyview
+      comment_id:  t1_m3n5fqc
+      comment:     "None of this is relevant to the OP's argument. The OP is arguing that Luigi shouldn't be celebrated because..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 8, anger 1  |  neutral 9
+      link:        https://www.reddit.com/r/changemyview/comments/1hlkdjz/cmv_luigi_mangione_should_not_be_celebrated/m3n5fqc/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Nrdman:
+              In the capital of Kansas, there is a giant mural of John Brown, an anti
+              abolitionist who murdered people and was the first person to be executed on
+              charges of treason.
+              We already glorify murderers when it’s for a just cause
+          [2] u/AnyResearcher5914:
+              And who decides what cause is just and what is not? Where is the line of when it's
+              okay to murder someone? There are murals of Stalin and Mao all over the east. Does
+              that justify them? Silly.
+          [3] u/Nrdman:
+              Irrelevant to OP’s point
+          [4] u/AnyResearcher5914:
+              It is relevant. His argument was that Luigi shouldn't be celebrated if his actions
+              weren't justified.
+              My comment was stating that it is obvious that Stalin shouldn't be celebrated, yet
+              he has murals.
+          [FINAL] u/yyzjertl:
+              None of this is relevant to the OP's argument. The OP is arguing that Luigi
+              shouldn't be celebrated because "Once we start condoning such cold blooded killing
+              on streets where will it stop and where will we draw the line...Its a very very
+              slippery slope we have here." Observing that we already condone and celebrate
+              murderers and have for decades without anything obviously bad happening as a
+              result strongly suggests that there _is_ no slippery slope: that the negative
+              consequences the OP forecasts aren't real. What you're saying here doesn't
+              meaningfully engage with any of that.
+
+  ---------- comment 42 of 50 ----------
+  [42] t1_m3sa2wd  r/AITAH
+      comment_id:  t1_m3sa2wd
+      comment:     "Instead of waiting for him you should really move on. If he was shaking the baby and SA you… why on gods gr..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 6, toxic 3  |  not_toxic 5, toxic 4
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 8, sarcastic 1  |  not_sarcastic 7, sarcastic 2
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 7, agree 2  |  disagree 8, agree 1
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 7, disgust 2  |  anger 5, disgust 3, neutral 1
+      link:        https://www.reddit.com/r/AITAH/comments/1hm8tcv/aitah_i_spray_painted_his_car_after_he_broke_a/m3sa2wd/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/LunaMitch:
+              Yeah, you’re kinda the AH here. I get that you’re hurt and angry, but vandalizing
+              his car crosses a line. It’s not gonna solve anything and could actually get you
+              into legal trouble. Maybe focus on setting boundaries and finding a healthy way to
+              process all this instead.
+          [2] u/Top-Count3665:
+              Its not fair he didnt get arrested for shaking the baby hard and sexually abusing
+              me and leaving me to die when I OD' from a suicide attempt
+          [3] u/LunaMitch:
+              I'm so sorry you went through that, it’s absolutely not fair or okay. You deserve
+              justice and support, please reach out to someone who can help.
+          [4] u/Top-Count3665:
+              His best friend was on my side and cut him off but then his girlfriend got jealous
+              and made him block me since she doesnt want him talking to women
+          [FINAL] u/LostCat_13:
+              Instead of waiting for him you should really move on. If he was shaking the baby
+              and SA you… why on gods green earth do you want such a man back in your and your
+              kids lives?
+
+  ---------- comment 43 of 50 ----------
+  [43] t1_m3zv80c  r/AmIOverreacting     changes: *toxicity  *emotion
+      comment_id:  t1_m3zv80c
+      comment:     "Girl close your DMS then??"
+    * toxicity:  toxic  ->  not_toxic
+                 no context -> 4 real:  toxic 7, not_toxic 2  |  not_toxic 5, toxic 4
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 8, neutral 1  |  disagree 7, neutral 2
+    * emotion:   anger  ->  neutral
+                 no context -> 4 real:  anger 5, neutral 3, disgust 1  |  neutral 4, disgust 2, anger 2, surprise 1
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hn7jr2/aio_i_feel_like_im_overreacting_about_how_this/m3zv80c/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/ElephantNo3640:
+              Blue bubble is overreacting at every turn.
+          [2] u/charlotte-delaurier:
+              Fair enough. This is why I am here asking, in the event I need to go apologise for
+              my shitty behaviour.
+          [3] u/Severe-Ad-9377:
+              Good on you for taking accountability though
+          [4] u/charlotte-delaurier:
+              I take partial accountability so far. There are differing opinions on this thread.
+              But, it takes two to create an argument, right? We will just need to have a
+              discussion when I have cooled off. Being slammed with ppls horny DMs about other
+              women is draining on a good day, lol.
+          [FINAL] u/Severe-Ad-9377:
+              Girl close your DMS then??
+
+  ---------- comment 44 of 50 ----------
+  [44] t1_m48oplq  r/changemyview
+      comment_id:  t1_m48oplq
+      comment:     "But you're ignoring the fact that Christians routinely ignore biblical rules and have done since almost the..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 6, anger 3  |  neutral 8, anger 1
+      link:        https://www.reddit.com/r/changemyview/comments/1hobncy/cmv_a_truly_secular_state_is_nigh_impossible_to/m48oplq/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/JaggedMetalOs:
+              I think there's two main points
+              One is that just because a law agrees with religion doesn't make it a religious
+              law. Religions say that murder is bad, but I'm sure you'll agree laws against
+              murder are perfectly in line with a secular society.
+              The other is religious people almost never 100% agree with each other or their
+              religious texts. Just as an example a majority of Christians say society should
+              accept homosexuality. Is this cognitive dissonance on a mass scale, or is
+              religious thought simply not as inflexible as you think it is?
+          [2] u/YourGuyElias:
+              I don't disagree with your first point.
+              Isn't it cognitive dissonance on a mass scale though?
+              Let's go through the logic, and as such the clauses and conclusion, of somebody
+              that's religious. At least a religious person following a hypothetical
+              monotheistic religion that outright says homosexuality is bad as frankly, I'm not
+              well versed enough in theology to really confidently say whether Christianity
+              outright says homosexuality is bad enough.
+              Clause 1: There is a God that is all good, all-knowing and all-powerful.
+              Clause 2: There is a set of religious texts that express this God's morality, or
+              at least parts of it. These religious texts are accurate and have not been
+              tampered with.
+              Clause 3: These religious texts, or at least the organized institution that my
+              faith is headed by's interpretation, express that homosexuality is a sin.
+              Clause 4: These religious texts, or at least the organized institution that my
+              faith is headed by's interpretation, states that it is imperative to spread the
+              good word and save others from sin, or in other words, to prosletyze.
+              Conclusion: Homosexuality is a sin, as per my all good and all-knowing God, and
+              there should be some kind of attempt on my end to save sinners from their sin and
+              ignorance regarding their potential damnation.
+              If none of these are clauses are untrue and there are no leaps in logic, how can
+              there not be a massive amount of dissonance between what you ardently believe to
+              be true and then what somebody that's tolerant would then turn to accept. If
+              Clause 1 is literally the foundation of your understanding of reality, and Clause
+              2 is what you know to help further your understanding of reality, and Clause 3 and
+              Clause 4 are true for this hypothetical religion, how could it not be a *massive*
+              amount of cognitive dissonance?
+          [3] u/JaggedMetalOs:
+              > Isn't it cognitive dissonance on a mass scale though?
+              That's only true of someone who thinks the religious text should be taken
+              absolutely and at 100% literal face value. Lets take some more examples, the bible
+              clearly states you shouldn't eat pork or wear clothes of mixed fabric. Jesus never
+              came out and explicitly said those things were now ok, yet for a very long time
+              Christians have ignored those rules. So either Christians have existed in a state
+              of perpetual cognitive dissonance for almost the entire length of Christian
+              history, or actually most religious people don't take their religious text as 100%
+              literal and instead interpret it more loosely.
+          [4] u/YourGuyElias:
+              "Lets take some more examples, the bible clearly states you shouldn't eat pork or
+              wear clothes of mixed fabric. Jesus never came out and explicitly said those
+              things were now ok, yet for a very long time Christians have ignored those rules.
+              So either Christians have existed in a state of perpetual cognitive dissonance for
+              almost the entire length of Christian history"
+              But in that case, haven't they?
+              Can you really argue that Clause 1 & Clause 2 don't act as the foundation for a
+              religious person's understanding of reality or at least, at a minimum, of what is
+              moral good?
+              Clause 1 is definitely true in that regards. Clause 2 should serve as true unless
+              an individual is simply not informed on those texts in totality.
+          [FINAL] u/JaggedMetalOs:
+              But you're ignoring the fact that Christians routinely ignore biblical rules and
+              have done since almost the start of Christianity, so your clauses don't apply to
+              the vast majority of Christians.
+
+  ---------- comment 45 of 50 ----------
+  [45] t1_m4aespp  r/Askpolitics
+      comment_id:  t1_m4aespp
+      comment:     "No, States Rights is a real thing. The people of WA elected the legislature, the legislature decided to giv..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 7, toxic 2  |  not_toxic 8, toxic 1
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 7, not_sarcastic 2  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 9
+      emotion:   anger  ->  TIE
+                 no context -> 4 real:  anger 5, disgust 2, neutral 1, sadness 1  |  disgust 4, anger 4, neutral 1
+      link:        https://www.reddit.com/r/Askpolitics/comments/1hnrv6d/what_do_you_think_trump_will_do_with_immigration/m4aespp/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Mstenton:
+              Once you start enforcing immigration law and go after companies for hiring
+              illegals with stiff fines. The money dries up. Then cut the welfare benefits that
+              are intended to go to Americans. Many many of the illegals will self deport.
+              The last 4 years have been nothing but abhorrent.
+          [2] u/cptbiffer:
+              Undocumented immigrants do not and can not receive welfare benefits. Whoever told
+              you that they are is lying to you, probably to get you to look the other way while
+              the rich continue to fleece all of us.
+          [3] u/FrankCastleJR2:
+              You're the one lying. Illegal immigrants can not receive federal benefits.
+              In my sanctuary state ( Washington), and most others, they get food stamps,
+              college tuition, even paid for home loans.
+              There is actually a box to check.
+              "I am in the country illegally"
+          [4] u/cptbiffer:
+              The guy I responded to was talking about federal benefits, not what some states or
+              cities may or may not do.
+              But "states rights" only matters when it's time to hurt people instead of help
+              them, right?
+          [FINAL] u/FrankCastleJR2:
+              No, States Rights is a real thing.
+              The people of WA elected the legislature, the legislature decided to give our
+              money to illegal aliens.
+              It didn't seem to make our state better, but that's how it goes.
+              Hopefully we set an example for the rest of the country on how not to run your
+              state.
+              Laboratory of Democracy.
+
+  ---------- comment 46 of 50 ----------
+  [46] t1_m4brpm4  r/Christianity
+      comment_id:  t1_m4brpm4
+      comment:     "Haha, well I've had the free will and we don't understand God discussion many times on this sub, mostly in ..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    neutral  ->  neutral
+                 parent -> 4 real:  neutral 8, agree 1  |  neutral 8, agree 1
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 6, joy 3  |  neutral 7, joy 2
+      link:        https://www.reddit.com/r/Christianity/comments/1hopt0l/i_just_had_a_mini_revelation_about_the_question/m4brpm4/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/H1veLeader:
+              The age old escape answers:
+              "Free will"
+              "God isn't wrong, you understand Him wrong"
+          [2] u/SeaChromite:
+              You come across as if you didn’t even read the post as if you only dismissed a
+              keyword
+          [3] u/H1veLeader:
+              None taken, people do often read up to a certain quote and then stop.
+              I did read the whole thing, I stand by my response as well. I don't intend to
+              necessarily dismiss the post so much as to point out the two core problems without
+              causing a text wall of explination.
+          [4] u/SeaChromite:
+              Don’t be afraid of a text wall, it covers nuances, the likes of which Reddit is
+              severely lacking in.
+          [FINAL] u/H1veLeader:
+              Haha, well I've had the free will and we don't understand God discussion many
+              times on this sub, mostly in relation to the problem of evil.
+              I'm happy to discuss it with you in private if you like.
+
+  ---------- comment 47 of 50 ----------
+  [47] t1_m4ezux0  r/AskMenAdvice
+      comment_id:  t1_m4ezux0
+      comment:     "Logic isn't emotion. You can't ever know whether the feelings will last or not. That is a known unknown. So..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 8, neutral 1
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 9
+      link:        https://www.reddit.com/r/AskMenAdvice/comments/1horiwf/is_it_possible_to_watch_porn_daily_but_still/m4ezux0/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Oktokolo:
+              Depends on the watcher and the watched.
+          [2] u/Agreeable-Fox-6012:
+              Does this mean, you may find the woman in the porn more atttactive than your gf ?
+          [3] u/Oktokolo:
+              Sure. Whether porn exists featuring a woman hotter than whoever you think right
+              now is the hottest women is a known unknown. You know, that you don't know it. So
+              it has to be assumed possible in risk assessment.
+              If you fear that women hotter than yours ruin your sex life, then stick to the
+              porn of which you know that it doesn't contain such women... and avoid social
+              media in general, because women literally make up half of the population and
+              rumors are, they are now on the internet too.
+          [4] u/Agreeable-Fox-6012:
+              Why are you with your girlfriend if you don’t think she’s the most attractive
+              woman on earth
+          [FINAL] u/Oktokolo:
+              Logic isn't emotion. You can't ever know whether the feelings will last or not.
+              That is a known unknown. So assuming an eternal life, you obviously would search
+              for the one absolutely perfect unicorn forever.
+              But humans are in fact mortal. So lifetime is limited, the upper bound being
+              somewhere above 100, but definitely well below 150 years (assuming some medical
+              advancements in the coming decades). How long would you want to search? Certainly
+              not forever because you just don't have that much time.
+              And it is impossible to know whether you will actually find someone even better
+              than whoever you happen to have already found. How many people, you happen to also
+              have emotions for, are you going to ignore just because there might or might not
+              be some unicorn out there?
+              My advice is: If you find someone you are romantically and sexually attracted to,
+              and happen to have the luck of them also being attracted to you, then make a
+              relationship with them work.
+              You may or may not get another chance with another or the same person. You can't
+              know.
+              And yes, I am more on the logical side here. But logically, you do not know
+              whether you will find a more attractive person. The risk exists and can't be
+              reduced to zero. You can know that and still settle down. You also don't have to
+              become a cheater or break up whenever you discover someone "better". Rationally,
+              time invested in a working relationship is an investment and a working
+              relationship is a valuable asset to keep and maintain.
+              Affection is what makes it happen. Ratio is what makes it last.
+
+  ---------- comment 48 of 50 ----------
+  [48] t1_m4gn2e6  r/AskMenAdvice
+      comment_id:  t1_m4gn2e6
+      comment:     "I mean you’re telling me that you think this guy is into you without actually just saying it outright. Like..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 5, toxic 4
+      sarcasm:   sarcastic  ->  sarcastic
+                 no context -> 4 real:  sarcastic 8, not_sarcastic 1  |  sarcastic 8, not_sarcastic 1
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 8, agree 1  |  disagree 9
+      emotion:   TIE  ->  neutral
+                 no context -> 4 real:  disgust 3, neutral 3, anger 3  |  neutral 4, disgust 3, anger 2
+      link:        https://www.reddit.com/r/AskMenAdvice/comments/1hpb6pt/why_did_my_platonic_guy_friend_ask_me_if_i_snore/m4gn2e6/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/maybejustadragon:
+              Obligatory. Why don’t you just ask him?
+              There is zero context here. Who knows?
+          [2] u/sensitive-abc-123:
+              He just asked randomly when we were out hiking in a group. He now has a
+              girlfriend. He friend zoned me after  I reciprocated interest when he was heavily
+              flirting with me (before the girlfriend).
+          [3] u/maybejustadragon:
+              But this doesn’t insinuate flirting.
+              This could him just wondering if you snore.
+              Like you’re looking into things that mean nothing. It seems more like you’re
+              trying to tell us something about you.
+          [4] u/sensitive-abc-123:
+              I was just curious. Seemed very random.
+              Trying to tell us something about you??
+          [FINAL] u/maybejustadragon:
+              I mean you’re telling me that you think this guy is into you without actually just
+              saying it outright.
+              Like snoring = this guy is into you?
+              Like no offence but you’re trying to insinuate something else.
+
+  ---------- comment 49 of 50 ----------
+  [49] t1_m4k18e2  r/AmIOverreacting
+      comment_id:  t1_m4k18e2
+      comment:     "Well she didn’t send this to you, she explained she meant she was sad about not having family, you made her..."
+      toxicity:  toxic  ->  toxic
+                 no context -> 4 real:  toxic 9  |  toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 7, sarcastic 2  |  not_sarcastic 7, sarcastic 2
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 9  |  disagree 8, agree 1
+      emotion:   anger  ->  anger
+                 no context -> 4 real:  anger 8, disgust 1  |  anger 8, disgust 1
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hprvfi/aio_by_being_offended_or_feeling_disrespected_by/m4k18e2/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Chance-Foundation-46:
+              YOR. You wanna be a hero so bad get over yourself
+          [2] u/Bumble-Bee-x-:
+              It’s not about me wanting to be a hero it’s about her wanting to be a victim, she
+              has no friends and her family cut her off, i’m starting to understand why tbh
+          [3] u/Traumarygelika:
+              You’re over reacting and you’re a bitch lol
+          [4] u/Bumble-Bee-x-:
+              Over reacting HOW!? She wrote ‘some people like me will be spending xmas alone’.
+              But she was invited to mine lol.
+          [FINAL] u/RemarkableStudent196:
+              Well she didn’t send this to you, she explained she meant she was sad about not
+              having family, you made her sadness about you and after she explained it, you
+              double and tripled down and then came to reddit to tell everyone what a horrible
+              person she is and sympathy farmed for yourself. You’re OR and a giant B
+
+  ---------- comment 50 of 50 ----------
+  [50] t1_m4q4i3u  r/Advice
+      comment_id:  t1_m4q4i3u
+      comment:     "I promise I was not advising anyone to start an online long distance relationship. It was hard as hell bein..."
+      toxicity:  not_toxic  ->  not_toxic
+                 no context -> 4 real:  not_toxic 9  |  not_toxic 9
+      sarcasm:   not_sarcastic  ->  not_sarcastic
+                 no context -> 4 real:  not_sarcastic 9  |  not_sarcastic 9
+      stance:    disagree  ->  disagree
+                 parent -> 4 real:  disagree 8, neutral 1  |  disagree 8, neutral 1
+      emotion:   neutral  ->  neutral
+                 no context -> 4 real:  neutral 9  |  neutral 9
+      link:        https://www.reddit.com/r/Advice/comments/1hq9du4/are_all_guys_only_sexually_interested_in_girls/m4q4i3u/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Equivalent_Level6267:
+              Relationships almost always begin with physical attraction. If you're not
+              physically attracted to someone then a relationship isn't going to last. Now, for
+              it to progress further there needs to be actual compatibility which is where
+              personality/values come in to play.
+          [2] u/nice-_-girll:
+              thanks
+          [3] u/trying_my_best-:
+              I would disagree. Met my boyfriend playing online games, we didn’t see each
+              other’s faces for the first month of talking. Took another year and a half to meet
+              in person. It’s been nearly 3 years and he’s currently asleep next to me. Guys
+              that age unfortunately don’t always think with their heads but it gets better lol!
+          [4] u/Marshall_Lawson:
+              Turning an online penpal into a real relationship, after over a year of not
+              meeting in person (sex or no), is not a realistic way to expect to have a
+              relationship. It works out for some people, but it's very rare. Yeah, sure, almost
+              everyone born after 1990 had an "online bf/gf" at some point when they were in
+              high school or middle school (i did). But they almost never turn into real life
+              relationships, and it's irresponsible to advise young people to do so.
+              Kids need to learn how to talk to people in person.
+          [FINAL] u/trying_my_best-:
+              I promise I was not advising anyone to start an online long distance relationship.
+              It was hard as hell being long distance. I was only saying that physical and
+              sexual attraction does not need to be the only driving force behind a relationship
+              and that you can make emotional connections first. Most people nowadays meet on
+              dating apps so as long as people are practicing internet safety and are over 18 I
+              don’t see a huge issue with it. The reality is young people nowadays do not meet
+              people in person first and I think that’s okay.
+
+==============================================================================
+Comments whose majority changes, per label type:
+  toxicity   2 of 50
+  sarcasm    2 of 50
+  stance     1 of 50
+  emotion    7 of 50
+==============================================================================

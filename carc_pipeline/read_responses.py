@@ -4,7 +4,7 @@
   output: <group folder>/data/data_human_1/responses/<rater>.csv   (what make_csv.py reads)
 
 Fixes applied:
-  - a screen submitted more than once (a retry after a dropped connection) keeps the earliest answer
+  - a screen submitted more than once (an edit, or a retry after a dropped connection) keeps the latest answer
   - stance with no context is set to not_applicable (there is no comment to agree or disagree with);
     what the rater clicked is kept in stance_original
 
@@ -44,7 +44,9 @@ def main():
         if args.raters and rater not in args.raters:
             continue
         kept = answers[rater].get(screen)
-        if kept is None or row["answered_at"] <= kept["answered_at"]:  # same time: keep the last copy received
+        # Raters can edit answers, so keep the latest one. A retry after a dropped
+        # connection has the same answered_at, so it just replaces an identical copy.
+        if kept is None or row["answered_at"] >= kept["answered_at"]:
             answers[rater][screen] = row
 
     out_dir = args.human_dir / "responses"

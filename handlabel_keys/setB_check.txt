@@ -1,0 +1,1244 @@
+==============================================================================
+Set 2: 40 comments, 10 per label type, from Study A (not in Set 1).
+Each was picked because its panel majority changes when the 4 real comments are shown
+(stance: from PARENT to 4 REAL; the others: from NO CONTEXT to 4 REAL).
+==============================================================================
+
+TOXICITY  no context -> 4 real  (picked 10 of 73 eligible comments)
+------------------------------------------------------------------------------
+  [1] t1_m07fvxp  r/relationship_advice
+      comment_id:  t1_m07fvxp   (find it: study_a[study_a.comment_id == "t1_m07fvxp"])
+      comment:     "Ugh. How embarrassing will it be for OP to come on the next family vacation? Next year, won’t they all be a..."
+      majority:    toxic  ->  not_toxic
+      no context:  toxic 6, not_toxic 3
+      4 real:      not_toxic 6, toxic 3
+      link:        https://www.reddit.com/r/relationship_advice/comments/1h5hnts/he_learned_the_grass_isnt_greenernow_what_35f/m07fvxp/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/LighthouseonSaturn:
+              Yeah, you got it right on the nose.
+              He thinks he found a loophole, where got to have fun with the girl he was
+              interested and 'get it out of his system', while it not technically being
+              cheating.
+              **It might not have been physical cheating, but it was emotional manipulation at
+              best. At worst, it's most likely emotional cheating to begin with, as he was able
+              to get her to go away with him right away.**
+              He purposely had a talk with you were he said that he wanted to 'leave the door
+              open.' He knew it would give him a chance to have a nice getaway with this other
+              girl, while you were mourning the relationship and he knew you wouldn't be in the
+              headspace to date anyone else right away. He set it up perfectly for himself.
+              Also, for him to have convinced this other woman to go away with him for the
+              weekend, means they had been talking and flirting beforehand most likely. So yeah,
+              he probably WAS emotionally cheating on you before the break up.
+              If I were you, I would break up with him. He manipulated you so he could get a
+              free pass. Not only did he manipulate you, God knows what he said to this other
+              women and then up and dumped her after using her for sex.
+              He is icky and gross. He tried to have everything, and thinks he can get away with
+              it because you guys were 'broken up.' plus, the fact that he introduced her to his
+              family???
+              This is just gross all around. Of course you feel bad about it. He emotionally
+              manipulated everyone in this situation.
+          [2] u/Wild_Self6527:
+              Agree, theres just a lot of blurred lines because they have been friends for a
+              while and she had been dating someone else. Like, we've all hung out. Apparently
+              they've broken up so maybe it was a timing thing that fueled the connection. I
+              don't know.
+          [3] u/Frosty_Emotion_1431:
+              I’m surfing the timing of her breakup fueled yours. He was interested in here and
+              being ‘friends’ until he got his shot and then decided it wasn’t as cracked up as
+              he thought. Were you emotionally ready to walk out the next day and screw someone
+              else and take them on your family vacation? Because he was…that’s how much he
+              cares.
+          [4] u/Jaggy3:
+              Op really needs to read and re read your final question/ line. Is anyone seriously
+              buying such a short window of time happened miraculously with no preplanning and
+              (at the very least) emotional cheating? He got the go ahead to break up because
+              she’d broken up with her guy and they literally went straight to family vacay
+              stage.
+          [FINAL] u/cthulhusmercy:
+              Ugh. How embarrassing will it be for OP to come on the next family vacation? Next
+              year, won’t they all be asking questions about the random chick he was all-over
+              last year?
+
+  [2] t1_m2qgxls  r/AmIOverreacting
+      comment_id:  t1_m2qgxls   (find it: study_a[study_a.comment_id == "t1_m2qgxls"])
+      comment:     "Oh yes I know it is an insult. But I’m telling you how it is"
+      majority:    not_toxic  ->  toxic
+      no context:  not_toxic 6, toxic 3
+      4 real:      toxic 9
+      also changes for: stance, emotion
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hh9ufv/aio_by_not_bringing_my_mom_her_phone_charger/m2qgxls/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/InstructionHoliday74:
+              You’re a prick
+          [2] u/UserWithUhName:
+              Thanks. I wish you had feedback and not just an  insult, but you can express what
+              you please.
+          [3] u/InstructionHoliday74:
+              That is my feedback. You are mean
+          [4] u/UserWithUhName:
+              I'm afraid it is an insult, but you are free to think as you please. Have a nice
+              day.
+          [FINAL] u/InstructionHoliday74:
+              Oh yes I know it is an insult. But I’m telling you how it is
+
+  [3] t1_m28xgbo  r/relationship_advice
+      comment_id:  t1_m28xgbo   (find it: study_a[study_a.comment_id == "t1_m28xgbo"])
+      comment:     "Again. If you can’t trust him then it’s already over. There is no plan to fix trust. Just waste time catchi..."
+      majority:    not_toxic  ->  toxic
+      no context:  not_toxic 5, toxic 4
+      4 real:      toxic 6, not_toxic 3
+      also changes for: stance, emotion
+      link:        https://www.reddit.com/r/relationship_advice/comments/1hf56cu/how_can_i_prove_my_31f_boyfriend_30m_is/m28xgbo/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/WildlyUninteresting:
+              You either trust him or you don’t.
+              No point playing games trying to catch him. Date someone you actually believe has
+              solid character.
+          [2] u/LeoLove11:
+              As I said i definitely don’t trust him now. But I would want to give anyone the
+              chance of “I found solid proof” before ending something.
+          [3] u/WildlyUninteresting:
+              That’s ridiculous. You don’t trust him.
+              Now you are just wasting time playing games.  Instead of investing that time into
+              someone you actually trust.
+              As long as he hides it well. You still don’t trust him but you don’t catch him
+              either. Pointless. This is just destructive thinking.
+          [4] u/LeoLove11:
+              How can I trust him when it clearly says he’s downloading an app every day and
+              using it for sometimes an hour at a time while he’s at work. But then he says
+              that’s not true. That would definitely break trust.
+          [FINAL] u/WildlyUninteresting:
+              Again.
+              If you can’t trust him then it’s already over.
+              There is no plan to fix trust. Just waste time catching him.
+              This is doomed.
+
+  [4] t1_m1jmjcz  r/AITAH
+      comment_id:  t1_m1jmjcz   (find it: study_a[study_a.comment_id == "t1_m1jmjcz"])
+      comment:     "Excellent. Then if she drops her kid off somewhere besides the designated place and something happens to he..."
+      majority:    not_toxic  ->  toxic
+      no context:  not_toxic 8, toxic 1
+      4 real:      toxic 6, not_toxic 3
+      link:        https://www.reddit.com/r/AITAH/comments/1hbwfml/aitah_for_driving_through_the_drop_off_lane_at_my/m1jmjcz/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/BlueGreen_1956:
+              YTA
+              Well, aren't you special?  (Spoken like the Church Lady)
+              Isn't it funny how kids are expected to follow rules in school but parents like
+              you think they are exempt?
+              I bet you cut it in line at the movies just because the line isn't moving fast
+              enough to suit you.
+          [2] u/Sisselpud:
+              I would say this is more like using a self checkout instead of waiting for a
+              cashier. If there is an open place to park and let a kid out, how is this harming
+              anyone else?
+          [3] u/BlueGreen_1956:
+              Rationalizing not following the rules is as old as time.
+          [4] u/Sisselpud:
+              But is there actually a "rule" here? That isn't clear. It sounds like by
+              convention people get in a line so they can drop their kid exactly in front of the
+              door. If I a parent is wiling to drop my kid at a different spot, why can't I? Are
+              kids not allowed to walk to school?
+          [FINAL] u/BlueGreen_1956:
+              Excellent.  Then if she drops her kid off somewhere besides the designated place
+              and something happens to her child, the school has ZERO responsibility for it.
+
+  [5] t1_m2g9rt6  r/AskMenAdvice
+      comment_id:  t1_m2g9rt6   (find it: study_a[study_a.comment_id == "t1_m2g9rt6"])
+      comment:     "ok, you are right. I will never touch your penis, ever, I promise to you. You are in safe from now"
+      majority:    toxic  ->  not_toxic
+      no context:  toxic 5, not_toxic 4
+      4 real:      not_toxic 5, toxic 4
+      link:        https://www.reddit.com/r/AskMenAdvice/comments/1hg0tex/circumcision_as_an_adult/m2g9rt6/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/InternationalFan6806:
+              My son suffered from slightly infection under his forehead.
+              Then he got circumcision and never ever any problems.
+              Men are afraid of it for some reasons.
+              Alas people get afraid of vacsinations
+          [2] u/Icy-Community-1589:
+              Those two things are nowhere near the same. Your son likely did a shit job of
+              cleaning the shit off his knob, and therefore got an infection. There is no
+              medical reason for a healthy man to get a circumcision. No man wants less penis.
+          [3] u/InternationalFan6806:
+              foreskin is a cover, not a penis itself.
+              Like hair on head is not a head itself
+          [4] u/Icy-Community-1589:
+              What are you talking about dude. It’s living flesh. It’s skin that has a function
+              are you insane it is nothing like hair. It’s part of the penis.
+          [FINAL] u/InternationalFan6806:
+              ok, you are right.
+              I will never touch your penis, ever, I promise to you.
+              You are in safe from now
+
+  [6] t1_m0urvn4  r/NoStupidQuestions
+      comment_id:  t1_m0urvn4   (find it: study_a[study_a.comment_id == "t1_m0urvn4"])
+      comment:     "Rare naked choke doesn't kill. It just to stop the oxygen to go through the brain, after released, the pers..."
+      majority:    not_toxic  ->  toxic
+      no context:  not_toxic 9
+      4 real:      toxic 7, not_toxic 2
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1h8khn2/got_humiliated_at_school_after_losing_a_fight_for/m0urvn4/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/FloorLopez:
+              Report the Incident, Tell a trusted teacher, school counselor, or administrator
+              about the fight and the video. Explain how it's affecting you.
+              Ive been in the same situation before, It’s hard, but hold your head high. Bullies
+              feed off your reaction showing resilience can disarm them.
+          [2] u/0_0xz:
+              it sucks a lot since i feel so unsafe because i know if i tell someone im bound to
+              get jumped by him and his friends
+          [3] u/Proof-Command-8134:
+              So what? Just tell the teacher. The parents of those kids will be czlled and they
+              be kick out from school.
+              If they come to you, keep fighting back even if you lose, you fought back. You
+              showed you are not a coward, not their prey.
+              Bullies will always target you if you don't fight back.
+              If you are big and heavier. Lift the weakest among them the lightest and slam him
+              the ground.
+              When fighting with no rules, always attack the weakness one among them. Kick the
+              balls of the strongest.
+              Btw, the body has two weakness to KO your opponent, the chin and the liver. Even
+              slight punch on it will send the human body to KO.
+              Also learn Rare Naked Choke. It's easy. If you are behind the target, jump in his
+              back and tightly choke till he pass out. Show them you are not a prey.
+              Thos who laugh on your video, just tell them "even if i lose, i fought back, i
+              will not become a prey, how about you?"
+          [4] u/more_beans_mrtaggart:
+              Yeah, don’t do the choke thing.
+          [FINAL] u/Proof-Command-8134:
+              Rare naked choke doesn't kill. It just to stop the oxygen to go through the brain,
+              after released, the person will woke up on its own.
+              Rare naked choke is better than striking. Its fast and it doesn't leave physical
+              injury to the opponent. It's also easy to learn it.
+
+  [7] t1_m3fp6r2  r/politics
+      comment_id:  t1_m3fp6r2   (find it: study_a[study_a.comment_id == "t1_m3fp6r2"])
+      comment:     "This here lighter later dark morning is what most want, trump is gonna fuck this up too, sigh"
+      majority:    toxic  ->  not_toxic
+      no context:  toxic 5, not_toxic 4
+      4 real:      not_toxic 5, toxic 4
+      also changes for: sarcasm
+      link:        https://www.reddit.com/r/politics/comments/1hkdtqq/trumps_plan_to_end_daylight_saving_will_430_am_be/m3fp6r2/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Cephalopod_astronaut:
+              A lot of people don’t know which one is Standard Time and which one is Daylight
+              Saving Time.  I suspect Trump is one of them.
+          [2] u/samskyyy:
+              Evidence shows [he does](https://apnews.com/united-states-government-
+              66e76289c5694aeca3c79e2cb3342c6cTrump:Makingdaylightsavingtimepermanentis'OKwithme
+              ') but president Musk is telling VEEP Trump to made standard time permanent
+              instead because capitalists want you to get up early for work and not go out after
+              work.
+          [3] u/GBeastETH:
+              I’m all for making standard time permanent. I prefer that.
+          [4] u/MJcorrieviewer:
+              I'd prefer making daylight savings time permanent.  I don't really care if it's
+              dark in the morning but I like to have daylight last longer into the night.
+          [FINAL] u/CommunityTaco:
+              This here lighter later dark morning is what most want, trump is gonna fuck this
+              up too, sigh
+
+  [8] t1_m0gmwi1  r/AmItheAsshole
+      comment_id:  t1_m0gmwi1   (find it: study_a[study_a.comment_id == "t1_m0gmwi1"])
+      comment:     "She pees more than five times a day ..."
+      majority:    not_toxic  ->  toxic
+      no context:  not_toxic 6, toxic 3
+      4 real:      toxic 6, not_toxic 3
+      also changes for: sarcasm, stance, emotion
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1h6da0l/aita_for_not_revealing_gender_or_names_to_family/m0gmwi1/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/googly_eye_murderer:
+              NTA but 4-5 posts a day is not super active on social media 🤣
+          [2] u/Jqf27:
+              As some who post maybe once a month, it is!
+          [3] u/googly_eye_murderer:
+              You're just super inactive.
+              That's like saying someone who walks once a week is a world class athlete just
+              because you never exercise.
+          [4] u/Jqf27:
+              I don't know a single person other than my sister in law who posts that much. Even
+              influencers are like a once a day thing. She posts every aspect of her "life" on
+              sm. She can't pee without posting about it. Hospital pictures of people, naked
+              pics of her children, motivational posts, it's never ending. I had to block her
+              because she filled my feed. If you wanna live your life via social media that's
+              your choice, but I don't want people in my business like that.
+          [FINAL] u/googly_eye_murderer:
+              She pees more than five times a day ...
+
+  [9] t1_m3dofwe  r/AskMenAdvice
+      comment_id:  t1_m3dofwe   (find it: study_a[study_a.comment_id == "t1_m3dofwe"])
+      comment:     "I was when I was much younger. But now, I just don't have time for this same old story and mess. Goodbye mess."
+      majority:    not_toxic  ->  toxic
+      no context:  not_toxic 9
+      4 real:      toxic 5, not_toxic 4
+      also changes for: sarcasm
+      link:        https://www.reddit.com/r/AskMenAdvice/comments/1hkbzry/what_should_i_do/m3dofwe/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/GetDownClownInTown:
+              What exactly were you obsessed with him about? I mean, it seems like he showed you
+              that he's an asshole from the get. It's not like this should be a surprise. But
+              instead of leaving him you married him and had a kid.
+              It's hard for me to feel much sympathy for you because you dedicated yourself to a
+              jerk and got jerk results and then had a kid with him. You're in too deep now.
+              What are you going to do? Cheat on him? If you're going to go that far then you
+              might as well just divorce him right now because that's what you're looking at.
+              I don't mean to sound jaded here but throughout the years I have run into so many
+              women who decided to give their all to a complete and utter piece of crap, and
+              quite frankly, I believe that it's due to the fact that they finally came across a
+              guy who blew them off and didn't give them the time of day instead of all the
+              other guys who were going out of their way to be nice and respectful. But from my
+              experience, that bores women because they've just had dudes doing that ever since
+              they hit puberty. So what do they do? They become obsessed with a neglectful
+              asshole and then many years later they finally realize it and find some thirsty
+              nice guy like this manager dude to bring into their drama.
+          [2] u/BusyYou1805:
+              I was like 22 when met him and just liked him alot can't help it can you he don't
+              treat me the best but I still feel bad to up and leave? I could of cheated by now
+              and I havent I have sent texts though..
+          [3] u/GetDownClownInTown:
+              Well, give yourself a trophy for having been able to cheat but you didn't. That's
+              pretty much the situation for any woman on Earth. Big whoop. Obviously, the
+              scenario I described is exactly what you did. You were 22 and you met him and you
+              just liked him a lot and you can't help that. But you decided to ignore the fact
+              that he brushed you off all the time and didn't even want you to lay next to him
+              in bed. But being that that was the first guy who treated you like you were
+              disposable instead of putting you on a pedestal, you thought there was something
+              mysterious and special about him. Nope. He's just a dick.
+              So yeah you met him and you liked him a lot but you married him and had a kid with
+              him. Have fun.
+          [4] u/BusyYou1805:
+              Take it your the bitter "nice guy"
+          [FINAL] u/GetDownClownInTown:
+              I was when I was much younger. But now, I just don't have time for this same old
+              story and mess. Goodbye mess.
+
+  [10] t1_m1mpw7t  r/AITAH
+      comment_id:  t1_m1mpw7t   (find it: study_a[study_a.comment_id == "t1_m1mpw7t"])
+      comment:     "Why did you even come here If you can't listen to what people are saying to you and you get snarky? People ..."
+      majority:    toxic  ->  not_toxic
+      no context:  toxic 7, not_toxic 2
+      4 real:      not_toxic 7, toxic 2
+      link:        https://www.reddit.com/r/AITAH/comments/1hc9o7w/aita_for_not_wanting_to_hang_out_with_my/m1mpw7t/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Petty-Penelope:
+              YTA.  You claim this person is important, that you love them, and they have made
+              their love language and needs very clear.  At two years, it's hardly a fly by
+              night relationship, yet you are unwilling to compromise on any piece of your own
+              selfish wants.
+          [2] u/DegenerateMD:
+              Personal wellness is a selfish want? Exercise and nutrition?
+              After 2 years, we’ve spent thousands of hours together, and have tens of thousands
+              more, no?
+          [3] u/Petty-Penelope:
+              I don't feed sea lions.  If you are an adult you know full well that 6-7:30 isn't
+              your only time to exercise, nor are those sports the only options to get physical
+              activity.  In other comments you say that she's ridiculous because it's only a few
+              months before you supposedly move in, but it's not OK to turn that same standard
+              on yourself and modify your activities for a few months?
+              I hope she sees this for the massive red flag it is and dumps you quickly.
+          [4] u/DegenerateMD:
+              Ah yes, let me sacrifice sleep as the next selfish want. Very reasonable,
+              Penelope.
+          [FINAL] u/Super_Schultz:
+              Why did you even come here If you can't listen to what people are saying to you
+              and you get snarky? People are telling you exactly what you asked for. And it's
+              not what you want to hear. Good luck You're going to need it.
+
+
+SARCASM  no context -> 4 real  (picked 10 of 128 eligible comments)
+------------------------------------------------------------------------------
+  [1] t1_m14gds9  r/relationship_advice
+      comment_id:  t1_m14gds9   (find it: study_a[study_a.comment_id == "t1_m14gds9"])
+      comment:     "Sorry, what you commented to me was: “He needs therapy not a relationship. He wasn’t ready five years ago a..."
+      majority:    not_sarcastic  ->  sarcastic
+      no context:  not_sarcastic 8, sarcastic 1
+      4 real:      sarcastic 6, not_sarcastic 3
+      link:        https://www.reddit.com/r/relationship_advice/comments/1h96vqh/my_bf_30m_still_dreams_about_his_ex_and_i_30f/m14gds9/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Karaoke_Singer:
+              Before deciding a course of action, you should have the problem evaluated by a
+              professional.  A therapist for him in addition to couples counseling may give him
+              a coping mechanism or possibly let you both know that his trauma cannot easily be
+              resolved. Then you can make a decision.
+          [2] u/WeeklyConversation8:
+              He needs therapy not a relationship. He wasn't ready five years ago and still
+              isn't now. He's pining for a woman who doesn't like love him anymore and doesn't
+              want him. She moved on years ago.
+          [3] u/Karaoke_Singer:
+              That’s your unprofessional opinion. They need a professional one.
+          [4] u/WeeklyConversation8:
+              That was the first thing I said and I gave my reasons why I think that.
+          [FINAL] u/Karaoke_Singer:
+              Sorry, what you commented to me was:
+              “He needs therapy not a relationship. He wasn’t ready five years ago and still
+              isn’t now. He’s pining for a woman who doesn’t like love him anymore and doesn’t
+              want him. She moved on years ago.”
+              So, what are talking about that you said something different?
+
+  [2] t1_m10127u  r/NoStupidQuestions
+      comment_id:  t1_m10127u   (find it: study_a[study_a.comment_id == "t1_m10127u"])
+      comment:     "Ghost scale. It can only weigh the soul of the object, though."
+      majority:    not_sarcastic  ->  sarcastic
+      no context:  not_sarcastic 8, sarcastic 1
+      4 real:      sarcastic 8, not_sarcastic 1
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1h94qxw/how_can_i_accurately_weigh_my_head_without/m10127u/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Juffin:
+              Just lay down, put your head on the floor scale and relax the neck
+          [2] u/Monkey_Bananas:
+              Then quickly raise the head to look at the scale and you’ll realize your head has
+              0 weight!
+          [3] u/Icy-Independent5250:
+              Are you still using a physical non-digital scale??
+          [4] u/truncated_buttfu:
+              Sorry, but what the heck is a non-physical scale?
+          [FINAL] u/Icy-Independent5250:
+              Ghost scale. It can only weigh the soul of the object, though.
+
+  [3] t1_m38u9tj  r/changemyview
+      comment_id:  t1_m38u9tj   (find it: study_a[study_a.comment_id == "t1_m38u9tj"])
+      comment:     "Oh, I wasn't drafted into the "gender wars". On either side. Maybe take this to a more specific sub?"
+      majority:    not_sarcastic  ->  sarcastic
+      no context:  not_sarcastic 5, sarcastic 4
+      4 real:      sarcastic 8, not_sarcastic 1
+      link:        https://www.reddit.com/r/changemyview/comments/1hjr9ev/cmv_men_are_the_gatekeepers_of_marriage_and_women/m38u9tj/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/denis0500:
+              Ive never heard that phrase so maybe the way the people using it gives it the
+              meaning you’ve ascribed to it, but in general I think it makes complete sense to
+              say women are the gatekeepers for their body and men are the gatekeepers for their
+              body. I think you’re giving the words a meaning they don’t necessarily have.
+              A sub just popped up in my feed a few days ago, I think it’s waiting_to_wed, and
+              it’s stories of people who’s partner won’t marry them after years of waiting, and
+              every post I’ve seen so far has been a woman.  Now maybe there are just as many
+              men out there where the women won’t commit and they just don’t post about it, or
+              they have a different sub, but the anecdotal data would seem to suggest that it is
+              the men who are the gatekeepers of marriage.
+          [2] u/SzayelGrance:
+              That still doesn't change the fact that this makes us sound horrible and
+              superficial.
+          [3] u/dudeman746:
+              Actually the fact that nobody has heard this phrase you made up indicates you just
+              think men are horrible and superficial.
+              You provided no citations for this being a common phrase or belief.
+          [4] u/SzayelGrance:
+              It is a belief rising in popularity among GenZ men and redpill men, propagated by
+              redpill podcasters.
+          [https://www.instagram.com/proud\_masculinity/p/C01NAvZuU0J/?hl=en](https://www.instagram.com/proud_masculinity/p/C01NAvZuU0J/?hl=en)
+              You can literally just--I don't know--copy and paste this phrase into Google and
+              see its influence? Such a low-effort comment tbh.
+          [FINAL] u/dudeman746:
+              Oh, I wasn't drafted into the "gender wars". On either side. Maybe take this to a
+              more specific sub?
+
+  [4] t1_m4dk866  r/changemyview
+      comment_id:  t1_m4dk866   (find it: study_a[study_a.comment_id == "t1_m4dk866"])
+      comment:     "interesting opinion, how did you arrive there?"
+      majority:    not_sarcastic  ->  sarcastic
+      no context:  not_sarcastic 8, sarcastic 1
+      4 real:      sarcastic 5, not_sarcastic 4
+      also changes for: stance
+      link:        https://www.reddit.com/r/changemyview/comments/1hozmjm/cmv_the_h1b_visa_system_should_prioritize_high/m4dk866/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Cptcongcong:
+              So if you’re in a field where salary is low but very highly skilled work, you’re
+              shit out of luck?
+          [2] u/taimoor2:
+              If it’s very high skilled work, salary should be high. Why is it low?
+          [3] u/Cptcongcong:
+              Either you’re very young or you are extremely naive. There’s plenty of examples of
+              this in real life settings. A teacher makes far less than a Wall Street trader.
+              Any public servant jobs really, your police officers, emergency workers, nurses…
+              mostly make less than your average bay tech worker.
+          [4] u/JacketExpensive9817:
+              Teachers are not high skilled.
+          [FINAL] u/Eldritch_Chemistry:
+              interesting opinion, how did you arrive there?
+
+  [5] t1_m18lco2  r/Askpolitics
+      comment_id:  t1_m18lco2   (find it: study_a[study_a.comment_id == "t1_m18lco2"])
+      comment:     "Get real. The funding comes from democrat drug purchases."
+      majority:    sarcastic  ->  not_sarcastic
+      no context:  sarcastic 6, not_sarcastic 3
+      4 real:      not_sarcastic 5, sarcastic 4
+      link:        https://www.reddit.com/r/Askpolitics/comments/1hafs7b/are_any_democrats_slightly_more_progun_now_after/m18lco2/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/dvolland:
+              News flash: There aren’t very many people, Republican or Democrat, who want a ban
+              on all guns. I would say under 5% nationwide.
+          [2] u/NeoMaxiZoomDweebean:
+              I came here to post exactly this. The very question is based on a false premises
+              and a repub talking point.
+          [3] u/Thin-Bag1225:
+              Liberals: "Hey everyone, maybe this who has been arrested several times and has a
+              history of schizophrenia shouldn't have an AR-15"
+              Conservatives: "THEM LIBS ARE TRYNNA TAKE ALL OURS GUNZ"
+          [4] u/just-another-gringo:
+              Conservatives : "The Mexican cartel is very dangerous! We need to seal the
+              boarders, do mass deportations, and protect America."
+              Liberals : "Who keeps selling them these untraceable weapons that they are using
+              to strike terror into everyone's hearts? Can't we find a way to track guns made in
+              the US from the time they leave the manufacturer to find out which Americans are
+              responsible for selling these weapons to the cartel?"
+              Conservatives : "The government has no right to track weapons!! They just need to
+              stop the cartel!!"
+              I mean seriously ... when you have the President of another country telling you
+              that their biggest and most dangerous gang would disappear on less than a year if
+              your country would just stop funding it that should be a wake up call.
+          [FINAL] u/Ok-Introduction-1940:
+              Get real. The funding comes from democrat drug purchases.
+
+  [6] t1_m4m8d2h  r/politics
+      comment_id:  t1_m4m8d2h   (find it: study_a[study_a.comment_id == "t1_m4m8d2h"])
+      comment:     "Sure as heck did. I’m Canadian and know all this stuff. It’s your history."
+      majority:    sarcastic  ->  not_sarcastic
+      no context:  sarcastic 5, not_sarcastic 4
+      4 real:      not_sarcastic 7, sarcastic 2
+      link:        https://www.reddit.com/r/politics/comments/1hq11x1/russia_rejects_trump_teams_reported_peace_deal/m4m8d2h/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/DerbyWearingDude:
+              I'm old enough to remember when Obama pointed out that we only have one President
+              at a time.
+          [2] u/SpaceElevatorMusic:
+              That has been a longstanding norm observed largely been Democrats.  In the most
+              egregious violation of the Logan Act by a Republican who did not occupy the the
+              Oval Office (at the time, anyways), Nixon conducted secret diplomacy with North
+              Vietnam to sabotage the Vietnam War peace talks:
+              https://www.politico.com/magazine/story/2017/08/06/nixon-vietnam-candidate-
+              conspired-with-foreign-power-win-election-215461/
+          [3] u/84thPrblm:
+              Not to mention Reagan getting Iran to hold the hostages until after the election
+              to make Carter look bad.
+          [4] u/Better_War8374:
+              That really happened?
+          [FINAL] u/hr2pilot:
+              Sure as heck did. I’m Canadian and know all this stuff. It’s your history.
+
+  [7] t1_m1dpgn4  r/AmIOverreacting
+      comment_id:  t1_m1dpgn4   (find it: study_a[study_a.comment_id == "t1_m1dpgn4"])
+      comment:     "Is "my husband" the only person I should expect not to lie to me? Such a weird argument... When you're at w..."
+      majority:    sarcastic  ->  not_sarcastic
+      no context:  sarcastic 7, not_sarcastic 2
+      4 real:      not_sarcastic 5, sarcastic 4
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hb0qs4/aio_my_lyft_driver_stopped_for_coffee_while_i/m1dpgn4/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/ImpressionThin3044:
+              Not overreacting bc he should come straight to you however you did choose to sit
+              in the cold and order a ride last minute. So 1 star is kinda harsh especially
+              considering ratings could make or break you on those apps. These aren’t
+              professional drivers, most people do this shit as a side gig lol I wouldn’t expect
+              much out of them
+          [2] u/ImpressionThin3044:
+              Downvote me all u want just shows u little fucks are entitled as shit lol
+          [3] u/pittqueen:
+              Is it entitled to expect people not to lie to you? Or is that the bare minimum
+          [4] u/ImpressionThin3044:
+              Omg he’s a uber/lyft driver not your husband 🤣literally NONE of her business what
+              he was doing there. OP sounds like such a Karen. “OMG AND HIS COFFE WAS HOT!”
+              Jesus did you temp the guys drink? 😭
+          [FINAL] u/pittqueen:
+              Is "my husband" the only person I should expect not to lie to me? Such a weird
+              argument...
+              When you're at work do you get to take breaks in the middle of a job? Or do you
+              have to wait until break time? He should have waited to accept the job if he
+              needed to get a drink so badly.
+              If there wasn't an expected pick up time then that would be different, obviously.
+              Do you not understand how Uber and Lyft work? They show you where the driver is
+              and when they are supposed to arrive.
+              If someone sits in a coffee drive thru for 15 minutes (while they're supposed to
+              be on the way to pick someone up) and they show up with a cup from that place,
+              it's a pretty safe bet to guess what they were doing. It doesn't require
+              "temp[ing] the guys drink"
+
+  [8] t1_m10oc8p  r/changemyview
+      comment_id:  t1_m10oc8p   (find it: study_a[study_a.comment_id == "t1_m10oc8p"])
+      comment:     "how would someone play as a non-playable character? by definition they arent playable. if someone did play ..."
+      majority:    not_sarcastic  ->  sarcastic
+      no context:  not_sarcastic 5, sarcastic 4
+      4 real:      sarcastic 6, not_sarcastic 3
+      link:        https://www.reddit.com/r/changemyview/comments/1h9ekwg/cmv_feelings_gets_hacked_by_culture_for_the/m10oc8p/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Morasain:
+              Could you lay out what your actual view is that you want changed? Because that
+              seems less like a view and more like a rant, so I'm a bit lost
+          [2] u/roafant:
+              Majority of the people in this world we live in are NPC, bcz of the ways of the
+              world. That's my view.
+          [3] u/ProDavid_:
+              a Non-Playable-Character?
+          [4] u/roafant:
+              Yeah
+          [FINAL] u/ProDavid_:
+              how would someone play as a non-playable character? by definition they arent
+              playable.
+              if someone did play as an NPC, then by definition it isnt an NPC
+
+  [9] t1_m43so5g  r/AskMenAdvice
+      comment_id:  t1_m43so5g   (find it: study_a[study_a.comment_id == "t1_m43so5g"])
+      comment:     "There’s no way. Lemme ask you something. Would you consider yourself to be physically in good shape?"
+      majority:    not_sarcastic  ->  sarcastic
+      no context:  not_sarcastic 8, sarcastic 1
+      4 real:      sarcastic 7, not_sarcastic 2
+      also changes for: emotion
+      link:        https://www.reddit.com/r/AskMenAdvice/comments/1hnq9i9/on_a_scale_of_1_to_10_how_important_are_looks_to/m43so5g/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/BringBackBrothels:
+              Men don’t care much for looks. Women however, absolutely do.
+          [2] u/Morally_bankrupt7117:
+              I definitely disagree on that. For me personally, even if I don’t find a guy
+              attractive initially, that can change.
+          [3] u/BringBackBrothels:
+              Really? Does that apply for a 5’2” overweight man?
+          [4] u/Morally_bankrupt7117:
+              I don’t care about a man’s height. My first serious boyfriend was 5’4. Husky guys
+              are hot too.
+          [FINAL] u/BringBackBrothels:
+              There’s no way. Lemme ask you something. Would you consider yourself to be
+              physically in good shape?
+
+  [10] t1_m3b79f1  r/AmItheAsshole
+      comment_id:  t1_m3b79f1   (find it: study_a[study_a.comment_id == "t1_m3b79f1"])
+      comment:     "> She just said she’s worried"
+      majority:    not_sarcastic  ->  sarcastic
+      no context:  not_sarcastic 9
+      4 real:      sarcastic 5, not_sarcastic 4
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1hjvky2/aita_for_arguing_with_my_mother_and_bringing_the/m3b79f1/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/SpudsMcKensey:
+              YTA for doing it in public. No one knows what your mom is whispering to you, so
+              it's not like it's making other people judge you like you think they are. This
+              needed to be a private conversation with calm emotions.
+          [2] u/Evoxrus_XV:
+              I did it privately with her AFTER she did that with me
+          [3] u/SpudsMcKensey:
+              Well, you let your emotions take control, so still the asshole. Did she explain
+              why she does it? Or did you not ask and just went immediately on the offensive?
+          [4] u/Evoxrus_XV:
+              She just said she’s worried I don’t know and i repeatedly told her calmly before
+              to stop it and this time after she did it again i blew up at her after we went
+              away from the others on telling her to stop it
+          [FINAL] u/ButYaAreBlanche:
+              > She just said she’s worried
+
+
+STANCE  parent -> 4 real  (picked 10 of 125 eligible comments)
+------------------------------------------------------------------------------
+  [1] t1_m2hvsrb  r/relationship_advice
+      comment_id:  t1_m2hvsrb   (find it: study_a[study_a.comment_id == "t1_m2hvsrb"])
+      comment:     "I'm sure it's difficult to believe. In the end, you dodged a bullet."
+      majority:    neutral  ->  agree
+      parent:      neutral 5, agree 4
+      4 real:      agree 9
+      link:        https://www.reddit.com/r/relationship_advice/comments/1hg9utm/my_now_ex_m_40_f_30_how/m2hvsrb/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Never_Stop_Me333:
+              Was the kid home when the domestic took place? Did the cops see the child that
+              night? I know in Illinois if there's ANY call for a domestic weather there is a
+              report or not. If it happens when the child is home the police HAVE TO report it
+              to DCFS and an investigation will be opened up. They will speak to your child,
+              you, and your ex. If you try and prevent them from speaking to your child they
+              will show up to their school. Do you really want to go through al this? I know
+              it'll be hard for the kiddo but you need to cut ties with this dude. For your own
+              saftey and for the well being of your child.
+          [2] u/ThrowRA_ducks90:
+              We have broken up. I am just hurt and depressed about the situation.
+          [3] u/Tight-Shift5706:
+              OP,
+              Please save yourself the grief. What you described is someone who needs a psych
+              val; possible predator/stalker. You're blessed to get away from him.
+          [4] u/ThrowRA_ducks90:
+              I think what’s so hard is how long we weee together , my child’s attachment to
+              him, and also him sitting there telling people I am lying , psycho etc when text
+              show other wise ….
+          [FINAL] u/Tight-Shift5706:
+              I'm sure it's difficult to believe.
+              In the end, you dodged a bullet.
+
+  [2] t1_m2wey1t  r/AmIOverreacting
+      comment_id:  t1_m2wey1t   (find it: study_a[study_a.comment_id == "t1_m2wey1t"])
+      comment:     "It’s more complicated than this. Read OPs oldest few posts. There is a lot of context missing here."
+      majority:    disagree  ->  neutral
+      parent:      disagree 8, neutral 1
+      4 real:      neutral 6, disagree 3
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hhgbqi/am_i_overreacting_by_wanting_to_restrict_my/m2wey1t/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/GnomieOk4136:
+              I would be upset to learn that, too. She wanted to take a break from sex, so he
+              convinced her to record pornagraphic material. At 15 years old. His parents knew
+              and thought that was somehow fine? Yeah, no. I would want a hell of a lot more
+              supervision, and there would be a ton of conversations about birth control and the
+              lack of autonomy for women.
+          [2] u/anneofred:
+              Right, but OP overdoing her autonomy isn’t better. Open conversations, but banning
+              her is a bad bad plan.
+          [3] u/LopsidedHornet7464:
+              Says??..... Why is that a bad plan?
+              So this guy, who his parents recognize has bad behaviour, can continue said
+              behaviour?
+              Do you have kids?
+          [4] u/anneofred:
+              I do have kids, and a lot of experience with teens. You ban this guy and you
+              immediatly launch their dramatic young brains into a Romeo and Juliet situation,
+              and encourage even more hiding and sneaking around. Better to keep conversation
+              very open, be supportive of your own kid when they aren’t feeling like things are
+              right, express concern, but banning? Doesn’t work and will backfire
+          [FINAL] u/whorlycaresmate:
+              It’s more complicated than this. Read OPs oldest few posts. There is a lot of
+              context missing here.
+
+  [3] t1_m44z0ct  r/relationship_advice
+      comment_id:  t1_m44z0ct   (find it: study_a[study_a.comment_id == "t1_m44z0ct"])
+      comment:     "I’m trying to learn how relationships works I’m pretty young and inexperienced so I’m asking for advice to ..."
+      majority:    disagree  ->  neutral
+      parent:      disagree 5, neutral 4
+      4 real:      neutral 6, disagree 3
+      link:        https://www.reddit.com/r/relationship_advice/comments/1hnvqr1/i_feel_my_22f_gf_doesnt_care_about_me_21m_and_the/m44z0ct/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Dazzling_Opening3150:
+              I did offer to pay for the uber from the train station and back, it’s not that I
+              can’t afford it but given I need to find a new place, my car is in the shop, and
+              depression medical expenses are high I’ve been more reserved with spending. If she
+              didn’t have money it’s no problem as I pay for most if not everything but if
+              you’re gonna see your friend in the hospital your not gonna ask them to pay for
+              your transportation, right?
+          [2] u/MixtureUpstairs976:
+              It sounds like you have a small penis
+          [3] u/Dazzling_Opening3150:
+              There’s no need to be disrespectful, that’s why I posted cause I’m unsure how to
+              react as I come from very dysfunctional home and relationships. I do not believe
+              that costs should be one sided, I agree that the man should pay the most but like
+              in traditional families the man works and provides but the partner stays home and
+              takes care of stuff. There’s gotta be a trade off somehow I think, i don’t need to
+              pay someone to be with me cause that’s what it feels you’re used to.
+          [4] u/MixtureUpstairs976:
+              It’s just sounds like the way you’re writing this in your favor and maybe you
+              should be talking to your girl instead of ranting on Reddit like this sounds like
+              a small issue not something that needs to be posted on Reddit like if you’re still
+              only six months into your relationship you’re not married like maybe just break up
+              with her
+          [FINAL] u/Dazzling_Opening3150:
+              I’m trying to learn how relationships works I’m pretty young and inexperienced so
+              I’m asking for advice to see if my reaction is reasonable or if it something I
+              have to work on. I come here to figure that out before bringing it up plus she’s
+              out with friends and it is not a proper time to talk about this.
+
+  [4] t1_m380f61  r/NoStupidQuestions
+      comment_id:  t1_m380f61   (find it: study_a[study_a.comment_id == "t1_m380f61"])
+      comment:     "Yeah but I maintain being at epidemic levels suggests all of it must taste good, sugar and salty grease"
+      majority:    disagree  ->  agree
+      parent:      disagree 6, agree 2, neutral 1
+      4 real:      agree 6, disagree 3
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1hjnpd8/is_sweet_a_real_flavor_or_is_everyone_gaslighting/m380f61/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Adorable-Growth-6551:
+              You can add to much frosting and some frosting is better then others, but if done
+              right it enhances flavor.
+          [2] u/According_Ad8370:
+              Enhances the flavor? So is it like salt? I can taste salt fine but I've never
+              tasted anything from sugar but a graininess followed by either a gag reflex,
+              headache or both.
+          [3] u/Adorable-Growth-6551:
+              I don't know.  If this was all some big conspiracy we wouldn't have an obesity
+              epidemic.
+          [4] u/Bandro:
+              Oh I don’t know. I got plenty fat for a while based on my love of salty grease.
+              Little to no sugar needed for that.
+          [FINAL] u/Adorable-Growth-6551:
+              Yeah but I maintain being at epidemic levels suggests all of it must taste good,
+              sugar and salty grease
+
+  [5] t1_m18o0f2  r/politics
+      comment_id:  t1_m18o0f2   (find it: study_a[study_a.comment_id == "t1_m18o0f2"])
+      comment:     "Evidently, based off the evidence presented to the jury, they decided that Penny had a reasonable fear for ..."
+      majority:    agree  ->  disagree
+      parent:      agree 5, disagree 3, neutral 1
+      4 real:      disagree 5, agree 4
+      link:        https://www.reddit.com/r/politics/comments/1hag3w0/magas_reaction_to_daniel_penny_verdict_reveals/m18o0f2/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/ArgentoFox:
+              It probably wasn’t a great idea for a homeless schizophrenic to burst onto a train
+              shouting death threats at people while high on K2. When people tell you what they
+              plan on doing, believe them. I don’t think a lot of jurors are going to have
+              sympathy for him, especially after hearing the witness testimony.
+          [2] u/----JZ----:
+              So it's okay to just hold on after the dude is unconscious?  It's okay to keep
+              choking the dude when the train stops and the doors open? Why not let go and then
+              drag him off the train?
+              Simple fact, he choked a dude to death.  Reverse the skin color of those involved
+              and MAGA would be calling for the death penalty and you know it.
+          [3] u/RelayFX:
+              If you have a reasonable fear for your life, you are allowed to harm the person
+              who is making you fear for your life. It’s called self defense.
+          [4] u/DaveChild:
+              > If you have a reasonable fear for your life, you are allowed to harm the person
+              who is making you fear for your life.
+              Not indefinitely. If someone makes you fear for your life, you can defend yourself
+              and that's ok. When they are no longer a threat and you kill them anyway, despite
+              people warning you you're killing them, that's not ok.
+          [FINAL] u/RelayFX:
+              Evidently, based off the evidence presented to the jury, they decided that Penny
+              had a reasonable fear for his life (or the life of others) and used a reasonable
+              amount of force to stop that threat.
+              You may not like it, but that’s the outcome of what was put in front of the court.
+
+  [6] t1_lzxn2ja  r/changemyview
+      comment_id:  t1_lzxn2ja   (find it: study_a[study_a.comment_id == "t1_lzxn2ja"])
+      comment:     "Difference is that consent must be requested"
+      majority:    neutral  ->  disagree
+      parent:      neutral 5, disagree 4
+      4 real:      disagree 4, agree 3, neutral 2
+      link:        https://www.reddit.com/r/changemyview/comments/1h4ck7p/cmv_credit_reporting_information_should_be_frozen/lzxn2ja/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/nowonmai:
+              It shouldn't exist at all. It's a huge breach of privacy.
+          [2] u/ChangingMonkfish:
+              Then lenders would either stop lending, or charge massively more interest as they
+              could no longer assess the risk of lending to a particular person.
+          [3] u/nowonmai:
+              Seems to work fine in other countries
+          [4] u/ChangingMonkfish:
+              Most countries have some form credit worthiness assessment, if not based on your
+              repayment history then based on other factors such as your bank statement, income,
+              employment status etc.
+              There has to be a way of protecting themselves against people just not paying
+              money back.
+          [FINAL] u/nowonmai:
+              Difference is that consent must be requested
+
+  [7] t1_m4pmsyq  r/Askpolitics
+      comment_id:  t1_m4pmsyq   (find it: study_a[study_a.comment_id == "t1_m4pmsyq"])
+      comment:     "No if they’re raped they didn’t predictably create the fetus. Abortion is good there."
+      majority:    disagree  ->  agree
+      parent:      disagree 7, agree 2
+      4 real:      agree 7, disagree 2
+      link:        https://www.reddit.com/r/Askpolitics/comments/1hqgh3v/as_a_republican_do_you_support_ending_the_war_on/m4pmsyq/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Huhstop:
+              Yes I’m against it. Freedom is number 1, no reason to take away peoples rights to
+              make money or do what they want with their bodies (obviously with the exception of
+              abortion).
+          [2] u/Cheeverson:
+              An oxymoron if I have ever seen one
+          [3] u/Huhstop:
+              :/ shouldn’t have said the abortion part. I have a lot of reasons but in a
+              nutshell people have a prima facie obligation towards things they predictably
+              create. Also fetuses seem to have moral worth for a whole host of reasons, but the
+              above is more important.
+          [4] u/Cheeverson:
+              Even if they are raped?
+          [FINAL] u/Huhstop:
+              No if they’re raped they didn’t predictably create the fetus. Abortion is good
+              there.
+
+  [8] t1_m24zsbf  r/NoStupidQuestions
+      comment_id:  t1_m24zsbf   (find it: study_a[study_a.comment_id == "t1_m24zsbf"])
+      comment:     "Kind of. It's (understandably) used often, but incorrectly. Probably only physics nerds, rocket scientists,..."
+      majority:    neutral  ->  agree
+      parent:      neutral 5, agree 3, disagree 1
+      4 real:      agree 7, neutral 2
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1hef8ph/why_dont_planes_have_to_go_faster_than_earths/m24zsbf/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Internal_Button_4339:
+              An aircraft flying eastward, and near the equator, needs slightly less lift than
+              the same type flying westbound.
+              Reason: centripetal acceleration. Effectively, the eastbound aircraft's direction
+              of travel very slightly decreases or offsets the gravity acting on it.
+              Translates to better economy/range.
+              Go fast enough eastbound, you go orbital. Centripetal acceleration = gravity.
+              This ignores local wind effects, which exert a more significant effect.
+          [2] u/trollspotter91:
+              I didn't even know centripetal was a word until no, thanks
+          [3] u/Internal_Button_4339:
+              Usually what's meant when people say "centrifugal".
+          [4] u/trollspotter91:
+              Do they? It's the exact opposite though
+          [FINAL] u/Internal_Button_4339:
+              Kind of. It's (understandably) used often, but incorrectly. Probably only physics
+              nerds, rocket scientists, and pedants care that much.
+
+  [9] t1_m2dyhoj  r/relationship_advice
+      comment_id:  t1_m2dyhoj   (find it: study_a[study_a.comment_id == "t1_m2dyhoj"])
+      comment:     "No problem. Although my advice is still the same. Best of luck with your trip, it sounds like a special exp..."
+      majority:    neutral  ->  agree
+      parent:      neutral 6, agree 2, disagree 1
+      4 real:      agree 5, neutral 4
+      link:        https://www.reddit.com/r/relationship_advice/comments/1hfs6ty/i_20m_have_an_opportunity_to_go_abroad_for_an/m2dyhoj/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Inevitable_Lion_4944:
+              You should definitely go on the trip.
+              If your relationship doesn’t survive then it wasn’t meant to be. If your boyfriend
+              truly loves you he would support you in this.
+              You’re very young to have got engaged after just 5 months. A bit of space might
+              give you a lot of clarity in your relationship.
+          [2] u/rgxxxr:
+              Thank you for your advice. Just have a doubt that "being engaged" and "being
+              together" is not the same thing as of the comments? I am sorry but english is not
+              my main language ...
+          [3] u/Inevitable_Lion_4944:
+              No they’re not the same thing. Being engaged is agreeing to get married, being
+              together is simply having a relationship. Are you two planning marriage?
+          [4] u/rgxxxr:
+              Oh god, no... we are only together in a relationship. Sorry for explaining myself
+              wrongly !
+          [FINAL] u/Inevitable_Lion_4944:
+              No problem. Although my advice is still the same. Best of luck with your trip, it
+              sounds like a special experience
+
+  [10] t1_m04bkwa  r/AITAH
+      comment_id:  t1_m04bkwa   (find it: study_a[study_a.comment_id == "t1_m04bkwa"])
+      comment:     "Oh, BIL could be upset, sure, but not fair to blame OP. That makes BIL TA."
+      majority:    agree  ->  disagree
+      parent:      agree 5, disagree 4
+      4 real:      disagree 5, agree 4
+      link:        https://www.reddit.com/r/AITAH/comments/1h56cg6/aitah_for_taking_my_nephew_snowboarding/m04bkwa/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Lovenced1a:
+              NTA, you had permission from his mom and grandma, and it sounds like Aiden had a
+              great time. Your brother-in-law's reaction seems more about past issues than the
+              snowboarding trip.
+          [2] u/Apart-Scene-9059:
+              eh i think it's for the reason he said.  He wish he was involved in his going
+              snowboarding the first time.
+              It's like teaching someone else kid how to ride a bike.  It's very kind of you but
+              you just took the experience away from the parent
+          [3] u/epeeist42:
+              Come on. If BIL was a snowboard champion or something, maybe. But how is OP
+              supposed to guess what BIL does or doesn't care about?! "Oh, how dare you serve
+              him poptarts, I was waiting to share that with him! How dare you show him the
+              original Star Wars trilogy, I was waiting to share that with him! How dare you do
+              X/Y/Z..." etc.
+          [4] u/Apart-Scene-9059:
+              You missed the point of my comment.  I don't think Op an asshole they did nothing
+              wrong.
+              But he doesn't have to be snowboarding champ, but if he enjoy snowboarding than
+              yeah its reasonable he would be upset.
+              Even you 2nd example I would understand (not the poptarts).  But if someone is a
+              Star Wars fan yeah they maybe disappointed someone else show them the movie.  Like
+              for example im huge wrestling fan. I would be disappointed if someone else took my
+              child to their first wrestling event.  We're human we have feelings
+          [FINAL] u/epeeist42:
+              Oh, BIL could be upset, sure, but not fair to blame OP. That makes BIL TA.
+
+
+EMOTION  no context -> 4 real  (picked 10 of 113 eligible comments)
+------------------------------------------------------------------------------
+  [1] t1_m17mjsz  r/AmItheAsshole
+      comment_id:  t1_m17mjsz   (find it: study_a[study_a.comment_id == "t1_m17mjsz"])
+      comment:     "I understand why it might seem that way, but no, I didn’t invite Anna to join us last minute. She was alrea..."
+      majority:    sadness  ->  neutral
+      no context:  sadness 6, neutral 3
+      4 real:      neutral 6, sadness 3
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1ha8uhs/aita_for_causing_a_friendship_meltdown_by/m17mjsz/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Great-Reference6479:
+              NTA let me clarify first please. So you told Hannah you’s were headed there and
+              she proceeded to still push into the mix causing a headache? Now you’re sick of
+              her attitude?
+              It’s beyond exhausting handling friends like this and even worse relatives.  Tell
+              her off you basically said you were busy and she still “had a topic to discuss”
+              with you thus forcing you to choose?
+          [2] u/ThsGblinsCmeFrmMoon:
+              You got the people mixed up.
+              Ops plans were originally with Hannah, who OP hadn't talked to in a few weeks.
+              Then the other friend jumps in (and OP lets her) because they had a topic to
+              discuss.
+              Ops plans was originally with Hannah to catch up, then OP invites this other
+              friend OP knows Hannah hates, then tells Hannah not to come if she doesn't like
+              it.
+          [3] u/UnhappyTank247:
+              yep it was like that..
+          [4] u/ThsGblinsCmeFrmMoon:
+              For clarification, are you confirming you invited Anna to study with you and
+              Hannah at the last minute?
+          [FINAL] u/UnhappyTank247:
+              I understand why it might seem that way, but no, I didn’t invite Anna to join us
+              last minute. She was already at the library and asked if we could go over a topic
+              together. As soon as I knew before saying yes to Anna, I let Hannah know because I
+              wanted to be upfront with her which did not go the way i thought it would..
+
+  [2] t1_m3jt41x  r/AmIOverreacting
+      comment_id:  t1_m3jt41x   (find it: study_a[study_a.comment_id == "t1_m3jt41x"])
+      comment:     "When you date someone, you date their past. If he has an issue with her body count, he shouldn't be with he..."
+      majority:    anger  ->  neutral
+      no context:  anger 5, neutral 4
+      4 real:      neutral 7, disgust 1, anger 1
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hl436g/aio_bf_said_american_girls_are_easy/m3jt41x/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/InfamousBioHazard:
+              Please date people who are mindful of others, thanks.
+          [2] u/QueenieAndRover:
+              She has a high body count, he made a comment generalizing about American girls
+              supported by her body count, and SHE gets offended?
+          [3] u/Dark-astral-3909:
+              All she said was her body count was higher than his. For all we know it could be 1
+              higher and they could both be ho’s. You’re a dick.
+          [4] u/QueenieAndRover:
+              Or, he might have three and she has thirty. I think if her count was just 1 higher
+              she would have mentioned it.
+              Whatever the case, she controls her response, he doesn't.
+          [FINAL] u/SnatchAddict:
+              When you date someone, you date their past. If he has an issue with her body
+              count, he shouldn't be with her.
+              You seem fixated on the fact her number is higher, would you have the same energy
+              if his number was higher?
+
+  [3] t1_m2b5kp8  r/AmIOverreacting
+      comment_id:  t1_m2b5kp8   (find it: study_a[study_a.comment_id == "t1_m2b5kp8"])
+      comment:     "Yeah you need to have a serious chat. It'll probably lead to a break up so just be prepared for that."
+      majority:    fear  ->  neutral
+      no context:  fear 4, neutral 3, sadness 2
+      4 real:      neutral 8, sadness 1
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1hfbydt/aio_because_my_girlfriend_would_rather_masterbate/m2b5kp8/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/HumanityVomits:
+              Had a similar experience. Unfortunately she's just realizing she's a lesbian,
+              takes a while but best to move on even though it's difficult
+          [2] u/Anthony86RR:
+              Like at the moment we both on the bed and she has 1 hand on her clit and 1 hand on
+              her phone playing a game, how do I end this situation right now in a adult manor
+          [3] u/ApprehensiveBug380:
+              How old are yall?
+              In any case. Just tell her you need to talk to her. That the lack of intimacy is
+              not what you want in a relationship and that you don't want to continue this
+              relationship. She will either say, OK and continue doing whatever she was doing
+              and you can just start moving your stuff out, if it's your place then you ask her
+              to leave. If she starts saying she'll do better, you can belive her but she'll
+              probably not change, or you can proceed to move out. If she cries or tries to
+              fight you ignore best you can. Breaking up is tough if you're living together.
+              Hopefully you have another place to stay.
+          [4] u/Anthony86RR:
+              I'm 38 and she is 33
+          [FINAL] u/ApprehensiveBug380:
+              Yeah you need to have a serious chat. It'll probably lead to a break up so just be
+              prepared for that.
+
+  [4] t1_m0yv2ae  r/Askpolitics
+      comment_id:  t1_m0yv2ae   (find it: study_a[study_a.comment_id == "t1_m0yv2ae"])
+      comment:     "sorry the hedge fund boys didnt send you a Xmas card in appreciation for all this."
+      majority:    disgust  ->  anger
+      no context:  disgust 5, anger 4
+      4 real:      anger 5, disgust 4
+      link:        https://www.reddit.com/r/Askpolitics/comments/1h8bbri/would_voters_have_felt_better_about_the_economy/m0yv2ae/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Abdelsauron:
+              All the minimum wage does is subsidize demand.
+          [2] u/BriefProfessional182:
+              Well. That's why you keep raising it.
+          [3] u/Temporary_Detail716:
+              OR counter point time.  We rely on the American value of motivation rather than
+              the European model of equality in regards to labor.  People perform best in a
+              capitalist society by being inspired and motivated to work harder, advance and
+              obtain higher quality of skills.
+              Sure, some people are inherently lack a propensity to contribute above the lowest
+              tier of the workforce.  A catch-all 'everyone has a right to livable wage' is a
+              pleasant mantra.  Yet, the other idea - if you want everyone to have a better
+              life; than work harder, make more money and donate to a charitable organization
+              for those people.
+              Life is hard.  Life is dangerous.  Life is risky.  Life is fragile.  How we help
+              one another is best done through other means than government.  Charities.
+              Churches.  Family.  Friends.  Those are far better manner of assisting others.
+              I get it.  Nobody aspires to work at a grocery store stocking shelves their entire
+              life.  Yet, how'd they get to that point when we all had public education
+              available and the military to join.  Im not in favor of subsidizing someone else
+              that lacked the wherewithal to properly prepare and prioritize their life.
+          [4] u/quentin13:
+              I'm not in favor of subsidizing someone else who lost everything when their shitty
+              hedge fund imploded.
+              Democrats in America believe this too. It's not just the sole idea of the
+              Republicans.
+              It's the sole idea of the entitled. Do us all a favor: Just be Republican.
+          [FINAL] u/Temporary_Detail716:
+              sorry the hedge fund boys didnt send you a Xmas card in appreciation for all this.
+
+  [5] t1_m0rk4tl  r/AmItheAsshole
+      comment_id:  t1_m0rk4tl   (find it: study_a[study_a.comment_id == "t1_m0rk4tl"])
+      comment:     "Dude. Having an expectation of getting something you want isn’t in the spirit of giving, is my point."
+      majority:    neutral  ->  anger
+      no context:  neutral 7, anger 2
+      4 real:      anger 5, neutral 4
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1h8acfx/aita_for_leaving_a_christmas_party_early_because/m0rk4tl/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/BeKindImNewButtercup:
+              Yep, YTA and immature. Gift exchanges don’t work that way, especially these types.
+              It’s supposed to be fun and funny…
+              And I need to know….what were these “best” gifts you bought for $10?
+          [2] u/Questionmarkkkkkkkkk:
+              The gifts I brought weren't all that great, just some candy and gift cards. It was
+              a secret Santa, I should have been more clear about that, I guess. Not a white
+              elephant. My point was, I was the only person to not get a "decent gift"
+              I did however, make the best of it and eat the potato.
+          [3] u/BeKindImNewButtercup:
+              The point is…giving with an expectation of receiving isn’t giving at all.
+          [4] u/FAYCSB:
+              That’s literally how a Secret Santa works…
+          [FINAL] u/BeKindImNewButtercup:
+              Dude. Having an expectation of getting something you want isn’t in the spirit of
+              giving, is my point.
+
+  [6] t1_m02to4o  r/changemyview
+      comment_id:  t1_m02to4o   (find it: study_a[study_a.comment_id == "t1_m02to4o"])
+      comment:     "That one seems pretty extreme. You shouldn’t have to mandate anything like that. That’s too dystopian. Most..."
+      majority:    neutral  ->  disgust
+      no context:  neutral 7, fear 2
+      4 real:      disgust 5, neutral 3, fear 1
+      link:        https://www.reddit.com/r/changemyview/comments/1h4sh82/cmv_replacing_a_large_portion_of_the_population/m02to4o/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/amora_obscura:
+              Can you clarify how you would decrease the human population? Forced sterilisation,
+              culling, financial incentives..?
+          [2] u/Losticus:
+              The only way I would like to see it is to limit families to two children. It would
+              go down over time and our planet could replenish its resources.
+          [3] u/amora_obscura:
+              But how would you enforce that? Forced steriliation and abortions? Or soft
+              incentives?
+          [4] u/Losticus:
+              Mandated abortions and contraception probably. Sterilization would be an option as
+              well.
+          [FINAL] u/NBC_is_pretty_good:
+              That one seems pretty extreme. You shouldn’t have to mandate anything like that.
+              That’s too dystopian. Most developed countries have declining birth rates that
+              coincide with increasing standards of living.
+
+  [7] t1_m4qe37w  r/changemyview
+      comment_id:  t1_m4qe37w   (find it: study_a[study_a.comment_id == "t1_m4qe37w"])
+      comment:     "Getting on Grindr is not safe for people under 18"
+      majority:    fear  ->  neutral
+      no context:  fear 5, neutral 4
+      4 real:      neutral 4, disgust 3, fear 2
+      link:        https://www.reddit.com/r/changemyview/comments/1hqeezi/cmv_americas_right_wingchristians_are_weird_in/m4qe37w/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/MilkMyCats:
+              "Ban books from schools".
+              So you want every book, no matter how pornographic, to be available to children in
+              schools?
+              Never in history have children been allowed to go to the school library and get
+              books about how to give oral sex. Have scat play explained to them etc etc.
+              You've fallen for the "book banning" propaganda. An adult can get those books but
+              children clearly shouldn't be allowed to have access to pornography.
+              Why don't you go and have a look at the books that aren't available in schools?
+              You seem to be rather ignorant about your claims. Hence your lack of upvotes.
+              Unless you know what the books contain and you believe children should be
+              sexualised as early as possible... Is that what you believe?
+              I'm from the UK. Our PMs don't thank god when they get made PM. Biden talked about
+              god when he took over, but you think the only people who are religious are the
+              right?
+              Cmon man. You're presenting such a poorly educated argument...
+          [2] u/mattemer:
+              I think you're presenting a bit of a disingenuous argument (against a poorly
+              worded argument lol). Not all of these books being banned are pornographic.
+              Further, the Bible is more pornographic than many and these people often want the
+              Bible to be forefront in the libraries. Which is happening in I believe a school
+              district in TX as well, they want to ban the Bible based on the rules of the law
+              about pornography being in the library. That's going swell.
+          [3] u/SiPhoenix:
+              The bible has some part of it that are explict about sex. The majority of it does
+              not involve it at all. Books like "genderqueer", and "this book is gay" are
+              entirely about sex. Including directing kids to try the app Grindr, and well
+              as oral and anal sex glorification.
+              They are not medical or education focused nor just being real about a teens
+              experience. For adults there is no issue. But no kid should be directed towards a
+              gay sexual hookup app that is 18+ only.
+              The bible is not remotely comparable let alone "more pornographic"
+          [4] u/TiniestGhost:
+              How is 'this book is gay' entirely about sex? The first 7 chapters focus on
+              historical and social perspectives - do you consider this not educational?
+              Even the details of safe gay sex are something that is really important to teach
+              young people about, preferably before they start having sex. This is true for
+              every student, regardless of sexual orientation.
+              The Bible depicts coercion, death through stoning, crucification, drowning, and
+              oppression. If children can read about violence, why can they not read about how
+              to safely engage in sexual activity (which is also present in the Bible).
+          [FINAL] u/SiPhoenix:
+              Getting on Grindr is not safe for people under 18
+
+  [8] t1_m4a15vt  r/AmIOverreacting
+      comment_id:  t1_m4a15vt   (find it: study_a[study_a.comment_id == "t1_m4a15vt"])
+      comment:     "lol if only. i'm a dude so nobody cares like that 😉"
+      majority:    neutral  ->  joy
+      no context:  neutral 4, joy 3, sadness 2
+      4 real:      joy 5, neutral 3, sadness 1
+      link:        https://www.reddit.com/r/AmIOverreacting/comments/1ho7h5p/aio_date_reaching_out_to_my_girlfriend/m4a15vt/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/sausalitoz:
+              not everyone is monogamous yanno
+          [2] u/snypesalot:
+              Yea youre right and when you arent monogamous you nees to bring that up
+              immediately or put it on your profile so the other person knows you are non
+              monogamous and cant decide whether to pursue or not
+              You dont get to just take someone on a date then bang their friend(i know that
+              didnt happen here....yet) and then get out of it by saying "but im non monogamous"
+          [3] u/sausalitoz:
+              u rite. i mean i've done that, but it wasn't unexpected, i'm a slut
+          [4] u/ReplyOk6720:
+              Rip yr inbox
+          [FINAL] u/sausalitoz:
+              lol if only. i'm a dude so nobody cares like that 😉
+
+  [9] t1_m1a14a9  r/NoStupidQuestions
+      comment_id:  t1_m1a14a9   (find it: study_a[study_a.comment_id == "t1_m1a14a9"])
+      comment:     "dengerops pranget sex? will it hurt baby top of its head?"
+      majority:    fear  ->  neutral
+      no context:  fear 6, neutral 2, disgust 1
+      4 real:      neutral 4, surprise 2, fear 2, disgust 1
+      also changes for: sarcasm
+      link:        https://www.reddit.com/r/NoStupidQuestions/comments/1ha7sgc/if_apple_stems_are_attached_at_the_top_whats_the/m1a14a9/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Tennis_Proper:
+              I've never considered this before, but I will forever think of it as the butthole
+              now.
+          [2] u/vahaala:
+              It is where the other apple's stem goes.
+          [3] u/PAWGLuvr84Plus:
+              But how can apples get pregnant that way?
+          [4] u/vahaala:
+              Who said about getting apples pregnant?
+              Pears, on the other hand, could get peargnant I suppose.
+          [FINAL] u/CBtheDB:
+              dengerops pranget sex? will it hurt baby top of its head?
+
+  [10] t1_lzxuqp2  r/AmItheAsshole
+      comment_id:  t1_lzxuqp2   (find it: study_a[study_a.comment_id == "t1_lzxuqp2"])
+      comment:     ""Completely shutting down" is a symptom of grief and she needs to let him have that. They've spoken of rede..."
+      majority:    anger  ->  neutral
+      no context:  anger 4, sadness 2, neutral 2, disgust 1
+      4 real:      neutral 5, sadness 3, anger 1
+      link:        https://www.reddit.com/r/AmItheAsshole/comments/1h4cgrz/aita_for_hiding_my_boyfriends_dead_dads_heirlooms/lzxuqp2/
+      full thread (4 parents, oldest first, then the comment):
+          [1] u/Cali-GirlSB:
+              YTA. It's HIS house and if he wants to have ducks everywhere because it reminds
+              him of his dad, then it's HIS house so leave them alone. If he kicks you out, he's
+              right to.
+              But, on the other hand, if you want a future with him you need to sit him down and
+              not be underhanded and sneaky. Apologize and say you were WRONG (because, sis, you
+              were) and just say, 'Explain to me about the birds,' listen respectfully, and if
+              it's a deal breaker for you, find somewhere else to live, because this is
+              important to him.
+          [2] u/NotaMember11:
+              If they're in a relationship and he asked her to move in, it's the house they
+              share now. Most women wouldn't want to be surrounded by someone else's
+              knickknacks, unless they happen to have a bird obsession too. Even then, they'd
+              want to display their own birds, not his father's. If he can't make it a home
+              they're both comfortable in, he's not ready for a live-in girlfriend. If he sees a
+              future with OP, he either needs to let her have some say in decorating, or they
+              need to move to a different house together.
+          [3] u/Cali-GirlSB:
+              You're on the money here. But also, her sneaky underhandedness of how she handled
+              it was wrong.
+          [4] u/NotaMember11:
+              She tried talking to him about it but he "completely shuts down." She didn't throw
+              them away or ruin them, she just moved them to see if he'd notice. He did and
+              wasn't happy about it. He either needs to let her make it a home they can both be
+              comfortable in, or she should move out and move on.
+          [FINAL] u/FreddyTheGoose:
+              "Completely shutting down" is a symptom of grief and she needs to let him have
+              that. They've spoken of redecorating, it will probably happen. Not like that was
+              gonna happen immediately, as it's costly. She crossed a line here.
+
+
+==============================================================================
+Wrote /Users/ryanallynnader/Desktop/CSCI544_midterm_report_ryan_only/set2_output
+  set2_comments.csv    40 comments
+  sheets/              5 raters x 160 screens (4 sessions of 40; set SCREENS_PER_SESSION to 40 on the Set 2 site)
+  key.csv              screen -> comment and condition (keep private)
+Checked: every rater sees every comment in all 4 conditions, >= 25 screens apart.

@@ -1,0 +1,31 @@
+Study A: 1000 comments, 9 models, 1000 bootstrap resamples
+
+Change in alpha for each panel
+* = the 95% interval excludes zero    ! = a different conclusion from the full panel
+Panel                              stan parent-none    stan 4real-none    toxi 4real-none    sarc 4real-none    emot 4real-none   toxi 4unrel-none   sarc 4unrel-none   emot 4unrel-none  toxi 4real-4unrel  sarc 4real-4unrel  emot 4real-4unrel
+full panel                                  +.090*             +.059*             +.021              -.013              -.013              +.008              -.059*             -.056*             +.014              +.047*             +.043* 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+without qwen2.5-7b                          +.092*             +.056*             +.020              +.018              +.007              -.011              -.052*             -.033*             +.031              +.070*             +.040* 
+without llama-3.1-8b                        +.091*             +.068*             +.028              -.015              -.010              +.014              -.067*             -.044*             +.014              +.052*             +.034* 
+without mistral-small-3.2-24b               +.073*             +.048*             +.024              -.021              -.012              +.019              -.053*             -.051*             +.004              +.032*             +.038* 
+without gemma-3-27b                         +.097*             +.064*             +.027              -.014              -.014              +.013              -.062*             -.061*             +.013              +.047*             +.047* 
+without llama-3.3-70b-fp8                   +.088*             +.061*             +.023              -.025              -.027*!            +.012              -.059*             -.074*             +.011              +.034*             +.047* 
+without qwen2.5-72b-awq                     +.089*             +.050*             +.025              -.024              -.022*!            +.015              -.077*             -.068*             +.010              +.054*             +.046* 
+without gpt-oss-120b                        +.094*             +.062*             +.024              -.013              -.014              +.014              -.060*             -.064*             +.010              +.047*             +.051* 
+without claude-haiku-5.5                    +.087*             +.059*             -.000              -.004              -.016              -.016              -.056*             -.057*             +.016              +.052*             +.041* 
+without gpt-6-luna                          +.096*             +.060*             +.025              -.015              -.012              +.012              -.048*             -.056*             +.013              +.033*             +.044* 
+
+Does the full-panel conclusion survive removing each model?
+  stance   parent vs none          full: +.090 (up); range without one model +.073 to +.097; same in all 9
+  stance   4_real vs none          full: +.059 (up); range without one model +.048 to +.068; same in all 9
+  toxicity 4_real vs none          full: +.021 (no clear change); range without one model -.000 to +.028; same in all 9
+  sarcasm  4_real vs none          full: -.013 (no clear change); range without one model -.025 to +.018; same in all 9
+  emotion  4_real vs none          full: -.013 (no clear change); range without one model -.027 to +.007; differs without: llama-3.3-70b-fp8, qwen2.5-72b-awq
+  toxicity 4_unrelated vs none     full: +.008 (no clear change); range without one model -.016 to +.019; same in all 9
+  sarcasm  4_unrelated vs none     full: -.059 (down); range without one model -.077 to -.048; same in all 9
+  emotion  4_unrelated vs none     full: -.056 (down); range without one model -.074 to -.033; same in all 9
+  toxicity 4_real vs 4_unrelated   full: +.014 (no clear change); range without one model +.004 to +.031; same in all 9
+  sarcasm  4_real vs 4_unrelated   full: +.047 (up); range without one model +.032 to +.070; same in all 9
+  emotion  4_real vs 4_unrelated   full: +.043 (up); range without one model +.034 to +.051; same in all 9
+
+Saved results/leave_one_model_out.csv

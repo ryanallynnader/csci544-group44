@@ -1,0 +1,111 @@
+panel,label_type,comparison,alpha_this,alpha_that,change,ci_low,ci_high,verdict,same_as_full_panel
+full panel,stance,parent minus none,0.5674,0.4777,0.0896,0.067,0.1102,up,True
+full panel,stance,4_real minus none,0.5362,0.4777,0.0585,0.0343,0.0828,up,True
+full panel,toxicity,4_real minus none,0.5447,0.5235,0.0212,-0.0089,0.0503,no clear change,True
+full panel,sarcasm,4_real minus none,0.4454,0.4579,-0.0125,-0.0405,0.0159,no clear change,True
+full panel,emotion,4_real minus none,0.5054,0.5187,-0.0134,-0.032,0.004,no clear change,True
+full panel,toxicity,4_unrelated minus none,0.5311,0.5235,0.0077,-0.0199,0.0375,no clear change,True
+full panel,sarcasm,4_unrelated minus none,0.3986,0.4579,-0.0593,-0.0886,-0.0302,down,True
+full panel,emotion,4_unrelated minus none,0.4623,0.5187,-0.0564,-0.0757,-0.0366,down,True
+full panel,toxicity,4_real minus 4_unrelated,0.5447,0.5311,0.0136,-0.0182,0.0431,no clear change,True
+full panel,sarcasm,4_real minus 4_unrelated,0.4454,0.3986,0.0468,0.0205,0.0736,up,True
+full panel,emotion,4_real minus 4_unrelated,0.5054,0.4623,0.0431,0.0224,0.0625,up,True
+without qwen2.5-7b,stance,parent minus none,0.5803,0.4879,0.0924,0.0683,0.1144,up,True
+without qwen2.5-7b,stance,4_real minus none,0.5439,0.4879,0.056,0.0294,0.0812,up,True
+without qwen2.5-7b,toxicity,4_real minus none,0.5675,0.5478,0.0197,-0.0117,0.051,no clear change,True
+without qwen2.5-7b,sarcasm,4_real minus none,0.4777,0.4599,0.0178,-0.0119,0.0485,no clear change,True
+without qwen2.5-7b,emotion,4_real minus none,0.5206,0.5136,0.007,-0.0123,0.0253,no clear change,True
+without qwen2.5-7b,toxicity,4_unrelated minus none,0.5364,0.5478,-0.0114,-0.0404,0.0183,no clear change,True
+without qwen2.5-7b,sarcasm,4_unrelated minus none,0.4076,0.4599,-0.0522,-0.0821,-0.0219,down,True
+without qwen2.5-7b,emotion,4_unrelated minus none,0.481,0.5136,-0.0326,-0.0531,-0.0129,down,True
+without qwen2.5-7b,toxicity,4_real minus 4_unrelated,0.5675,0.5364,0.0311,-0.0031,0.0619,no clear change,True
+without qwen2.5-7b,sarcasm,4_real minus 4_unrelated,0.4777,0.4076,0.0701,0.0421,0.0992,up,True
+without qwen2.5-7b,emotion,4_real minus 4_unrelated,0.5206,0.481,0.0396,0.0186,0.0604,up,True
+without llama-3.1-8b,stance,parent minus none,0.5754,0.4846,0.0908,0.0678,0.1132,up,True
+without llama-3.1-8b,stance,4_real minus none,0.5521,0.4846,0.0675,0.0419,0.0918,up,True
+without llama-3.1-8b,toxicity,4_real minus none,0.53,0.5021,0.0279,-0.0027,0.0561,no clear change,True
+without llama-3.1-8b,sarcasm,4_real minus none,0.4466,0.4617,-0.0151,-0.0439,0.0171,no clear change,True
+without llama-3.1-8b,emotion,4_real minus none,0.5087,0.5186,-0.0098,-0.0287,0.0078,no clear change,True
+without llama-3.1-8b,toxicity,4_unrelated minus none,0.5159,0.5021,0.0139,-0.0154,0.0442,no clear change,True
+without llama-3.1-8b,sarcasm,4_unrelated minus none,0.3948,0.4617,-0.0669,-0.0974,-0.036,down,True
+without llama-3.1-8b,emotion,4_unrelated minus none,0.4743,0.5186,-0.0443,-0.0645,-0.0237,down,True
+without llama-3.1-8b,toxicity,4_real minus 4_unrelated,0.53,0.5159,0.0141,-0.0195,0.0429,no clear change,True
+without llama-3.1-8b,sarcasm,4_real minus 4_unrelated,0.4466,0.3948,0.0518,0.0238,0.0796,up,True
+without llama-3.1-8b,emotion,4_real minus 4_unrelated,0.5087,0.4743,0.0344,0.0134,0.0551,up,True
+without mistral-small-3.2-24b,stance,parent minus none,0.5574,0.4838,0.0735,0.05,0.0953,up,True
+without mistral-small-3.2-24b,stance,4_real minus none,0.5322,0.4838,0.0483,0.0245,0.0741,up,True
+without mistral-small-3.2-24b,toxicity,4_real minus none,0.5368,0.5133,0.0235,-0.0062,0.0533,no clear change,True
+without mistral-small-3.2-24b,sarcasm,4_real minus none,0.4188,0.4394,-0.0206,-0.0498,0.0079,no clear change,True
+without mistral-small-3.2-24b,emotion,4_real minus none,0.5202,0.5325,-0.0123,-0.0319,0.0065,no clear change,True
+without mistral-small-3.2-24b,toxicity,4_unrelated minus none,0.5326,0.5133,0.0193,-0.0079,0.0473,no clear change,True
+without mistral-small-3.2-24b,sarcasm,4_unrelated minus none,0.3867,0.4394,-0.0528,-0.0829,-0.023,down,True
+without mistral-small-3.2-24b,emotion,4_unrelated minus none,0.4817,0.5325,-0.0508,-0.0698,-0.0305,down,True
+without mistral-small-3.2-24b,toxicity,4_real minus 4_unrelated,0.5368,0.5326,0.0042,-0.0276,0.0338,no clear change,True
+without mistral-small-3.2-24b,sarcasm,4_real minus 4_unrelated,0.4188,0.3867,0.0321,0.0032,0.0596,up,True
+without mistral-small-3.2-24b,emotion,4_real minus 4_unrelated,0.5202,0.4817,0.0385,0.0182,0.0592,up,True
+without gemma-3-27b,stance,parent minus none,0.5544,0.457,0.0974,0.0736,0.1193,up,True
+without gemma-3-27b,stance,4_real minus none,0.5207,0.457,0.0637,0.0395,0.0894,up,True
+without gemma-3-27b,toxicity,4_real minus none,0.5334,0.5066,0.0268,-0.0048,0.0575,no clear change,True
+without gemma-3-27b,sarcasm,4_real minus none,0.4148,0.429,-0.0142,-0.0439,0.0135,no clear change,True
+without gemma-3-27b,emotion,4_real minus none,0.4913,0.5053,-0.014,-0.0334,0.0051,no clear change,True
+without gemma-3-27b,toxicity,4_unrelated minus none,0.5201,0.5066,0.0135,-0.0169,0.0446,no clear change,True
+without gemma-3-27b,sarcasm,4_unrelated minus none,0.3673,0.429,-0.0616,-0.0919,-0.0312,down,True
+without gemma-3-27b,emotion,4_unrelated minus none,0.444,0.5053,-0.0613,-0.082,-0.0409,down,True
+without gemma-3-27b,toxicity,4_real minus 4_unrelated,0.5334,0.5201,0.0133,-0.0215,0.0446,no clear change,True
+without gemma-3-27b,sarcasm,4_real minus 4_unrelated,0.4148,0.3673,0.0474,0.02,0.0747,up,True
+without gemma-3-27b,emotion,4_real minus 4_unrelated,0.4913,0.444,0.0473,0.0257,0.0678,up,True
+without llama-3.3-70b-fp8,stance,parent minus none,0.5518,0.4639,0.0879,0.0642,0.1103,up,True
+without llama-3.3-70b-fp8,stance,4_real minus none,0.5254,0.4639,0.0615,0.036,0.0858,up,True
+without llama-3.3-70b-fp8,toxicity,4_real minus none,0.5263,0.5031,0.0232,-0.0073,0.0547,no clear change,True
+without llama-3.3-70b-fp8,sarcasm,4_real minus none,0.414,0.439,-0.025,-0.0535,0.0042,no clear change,True
+without llama-3.3-70b-fp8,emotion,4_real minus none,0.5016,0.5288,-0.0272,-0.0467,-0.0089,down,False
+without llama-3.3-70b-fp8,toxicity,4_unrelated minus none,0.5148,0.5031,0.0117,-0.0182,0.0426,no clear change,True
+without llama-3.3-70b-fp8,sarcasm,4_unrelated minus none,0.3804,0.439,-0.0586,-0.0904,-0.0278,down,True
+without llama-3.3-70b-fp8,emotion,4_unrelated minus none,0.455,0.5288,-0.0738,-0.093,-0.054,down,True
+without llama-3.3-70b-fp8,toxicity,4_real minus 4_unrelated,0.5263,0.5148,0.0114,-0.0231,0.0433,no clear change,True
+without llama-3.3-70b-fp8,sarcasm,4_real minus 4_unrelated,0.414,0.3804,0.0336,0.0066,0.0611,up,True
+without llama-3.3-70b-fp8,emotion,4_real minus 4_unrelated,0.5016,0.455,0.0466,0.0248,0.0674,up,True
+without qwen2.5-72b-awq,stance,parent minus none,0.5652,0.4762,0.0891,0.0662,0.1114,up,True
+without qwen2.5-72b-awq,stance,4_real minus none,0.5265,0.4762,0.0503,0.025,0.0754,up,True
+without qwen2.5-72b-awq,toxicity,4_real minus none,0.5248,0.4999,0.0249,-0.005,0.0553,no clear change,True
+without qwen2.5-72b-awq,sarcasm,4_real minus none,0.4288,0.4526,-0.0237,-0.0507,0.0057,no clear change,True
+without qwen2.5-72b-awq,emotion,4_real minus none,0.4975,0.5196,-0.022,-0.0418,-0.0038,down,False
+without qwen2.5-72b-awq,toxicity,4_unrelated minus none,0.5144,0.4999,0.0146,-0.0148,0.0449,no clear change,True
+without qwen2.5-72b-awq,sarcasm,4_unrelated minus none,0.375,0.4526,-0.0775,-0.1082,-0.0479,down,True
+without qwen2.5-72b-awq,emotion,4_unrelated minus none,0.4511,0.5196,-0.0684,-0.0887,-0.0477,down,True
+without qwen2.5-72b-awq,toxicity,4_real minus 4_unrelated,0.5248,0.5144,0.0104,-0.0232,0.0409,no clear change,True
+without qwen2.5-72b-awq,sarcasm,4_real minus 4_unrelated,0.4288,0.375,0.0538,0.028,0.0812,up,True
+without qwen2.5-72b-awq,emotion,4_real minus 4_unrelated,0.4975,0.4511,0.0464,0.0262,0.0663,up,True
+without gpt-oss-120b,stance,parent minus none,0.5717,0.4775,0.0943,0.0715,0.117,up,True
+without gpt-oss-120b,stance,4_real minus none,0.5391,0.4775,0.0616,0.0343,0.087,up,True
+without gpt-oss-120b,toxicity,4_real minus none,0.5536,0.5301,0.0235,-0.0076,0.0537,no clear change,True
+without gpt-oss-120b,sarcasm,4_real minus none,0.4306,0.4434,-0.0128,-0.0417,0.0177,no clear change,True
+without gpt-oss-120b,emotion,4_real minus none,0.5061,0.5197,-0.0136,-0.0354,0.0054,no clear change,True
+without gpt-oss-120b,toxicity,4_unrelated minus none,0.5438,0.5301,0.0137,-0.016,0.0462,no clear change,True
+without gpt-oss-120b,sarcasm,4_unrelated minus none,0.3833,0.4434,-0.06,-0.0897,-0.029,down,True
+without gpt-oss-120b,emotion,4_unrelated minus none,0.4552,0.5197,-0.0644,-0.0853,-0.0424,down,True
+without gpt-oss-120b,toxicity,4_real minus 4_unrelated,0.5536,0.5438,0.0099,-0.0224,0.0417,no clear change,True
+without gpt-oss-120b,sarcasm,4_real minus 4_unrelated,0.4306,0.3833,0.0473,0.0202,0.0743,up,True
+without gpt-oss-120b,emotion,4_real minus 4_unrelated,0.5061,0.4552,0.0509,0.0282,0.0725,up,True
+without claude-haiku-5.5,stance,parent minus none,0.5769,0.4898,0.0872,0.064,0.1087,up,True
+without claude-haiku-5.5,stance,4_real minus none,0.5492,0.4898,0.0594,0.033,0.0846,up,True
+without claude-haiku-5.5,toxicity,4_real minus none,0.579,0.5791,-0.0001,-0.0319,0.0302,no clear change,True
+without claude-haiku-5.5,sarcasm,4_real minus none,0.5291,0.5333,-0.0042,-0.0356,0.0289,no clear change,True
+without claude-haiku-5.5,emotion,4_real minus none,0.5003,0.516,-0.0156,-0.0358,0.004,no clear change,True
+without claude-haiku-5.5,toxicity,4_unrelated minus none,0.5633,0.5791,-0.0158,-0.0468,0.014,no clear change,True
+without claude-haiku-5.5,sarcasm,4_unrelated minus none,0.477,0.5333,-0.0563,-0.0897,-0.0218,down,True
+without claude-haiku-5.5,emotion,4_unrelated minus none,0.4589,0.516,-0.057,-0.0775,-0.0369,down,True
+without claude-haiku-5.5,toxicity,4_real minus 4_unrelated,0.579,0.5633,0.0158,-0.0181,0.0461,no clear change,True
+without claude-haiku-5.5,sarcasm,4_real minus 4_unrelated,0.5291,0.477,0.0521,0.0218,0.0846,up,True
+without claude-haiku-5.5,emotion,4_real minus 4_unrelated,0.5003,0.4589,0.0414,0.021,0.0619,up,True
+without gpt-6-luna,stance,parent minus none,0.5723,0.476,0.0963,0.0726,0.1202,up,True
+without gpt-6-luna,stance,4_real minus none,0.5359,0.476,0.0598,0.0343,0.0858,up,True
+without gpt-6-luna,toxicity,4_real minus none,0.5477,0.5228,0.025,-0.0061,0.0557,no clear change,True
+without gpt-6-luna,sarcasm,4_real minus none,0.438,0.4524,-0.0145,-0.0423,0.0143,no clear change,True
+without gpt-6-luna,emotion,4_real minus none,0.4997,0.5121,-0.0123,-0.0322,0.0069,no clear change,True
+without gpt-6-luna,toxicity,4_unrelated minus none,0.5348,0.5228,0.012,-0.0174,0.0424,no clear change,True
+without gpt-6-luna,sarcasm,4_unrelated minus none,0.4046,0.4524,-0.0478,-0.0786,-0.0178,down,True
+without gpt-6-luna,emotion,4_unrelated minus none,0.4561,0.5121,-0.056,-0.0776,-0.0349,down,True
+without gpt-6-luna,toxicity,4_real minus 4_unrelated,0.5477,0.5348,0.0129,-0.0209,0.0429,no clear change,True
+without gpt-6-luna,sarcasm,4_real minus 4_unrelated,0.438,0.4046,0.0334,0.0065,0.0608,up,True
+without gpt-6-luna,emotion,4_real minus 4_unrelated,0.4997,0.4561,0.0436,0.0204,0.0651,up,True

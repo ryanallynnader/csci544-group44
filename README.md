@@ -1,28 +1,22 @@
 # Group 44
 
-## Label Website Link
+To reproduce the results reported in the paper:
 
-https://ryanallynnader.github.io/544-project-poll1/
+1. From the repository root, navigate to the replication directory:
+   ```bash
+   cd post-m/replication_for_paper/
+   ```
 
-https://docs.google.com/spreadsheets/d/1Sx1chJoSIOfc-L2Qbo3F9xcYXQ2Xh6xJkza48kyohAk/edit?gid=828311105#gid=828311105
+2. Extract both ZIP archives in `data/`, keeping the extracted files in that directory.
 
-## Datasets
+3. Activate a Python environment and install NumPy. I used Python 3.13.17.
+   ```bash
+   pip install numpy
+   ```
 
-![Dataset experiments](figures/dataset_experiments.png)
+4. From `post-m/replication_for_paper/`, run:
+   ```bash
+   python run_all.py
+   ```
 
-- [study_A_4condition.csv](data/study_A_4condition.csv) — Study A dataset
-- [study_B_depth_sweep.csv](data/study_B_depth_sweep.csv) — Study B dataset
-
-## Figures
-
-![Figure 1](figures/figure1.png)
-
-Reproduce with [figure1.py](analysis/figure1.py).
-
-![Figure 2](figures/figure2.png)
-
-Reproduce with [figure2.py](analysis/figure2.py).
-
-![Figure 3](figures/figure3.png)
-
-Reproduce with [figure3.py](analysis/figure3.py).
+Results are printed to the terminal and saved as text files in `outputs/`.
